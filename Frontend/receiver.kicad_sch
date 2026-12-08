@@ -6,7 +6,7 @@
 	(paper "A3")
 	(title_block
 		(title "Receiver")
-		(date "2026-10-15")
+		(date "2026-12-08")
 		(rev "V1")
 		(company "Senior Design")
 		(comment 1 "Carter Cattadoris")
@@ -1995,7 +1995,7 @@
 					)
 				)
 			)
-			(property "Footprint" "RF_Converter:Balun_Johanson_5400BL15B050E"
+			(property "Footprint" "cwradar:Balun_Johanson_5400BL15B050E"
 				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2008,17 +2008,6 @@
 			)
 			(property "Datasheet" "https://www.johansontechnology.com/datasheets/5400BL15B050/5400BL15B050.pdf"
 				(at 0 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "4.9-5.9GHz 1:1 RF Transformer, Unbalanced to Balanced"
-				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2074,6 +2063,17 @@
 			)
 			(property "LCSC" ""
 				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "4.9-5.9GHz 1:1 RF Transformer, Unbalanced to Balanced"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2322,10 +2322,9 @@
 						)
 					)
 				)
-				(pin passive line
-					(at -2.54 -7.62 90)
+				(pin power_in line
+					(at 2.54 -7.62 90)
 					(length 2.54)
-					(hide yes)
 					(name "GND"
 						(effects
 							(font
@@ -2475,7 +2474,7 @@
 					)
 				)
 				(pin power_in line
-					(at 17.78 -15.24 180)
+					(at -12.7 -25.4 90)
 					(length 5.08)
 					(name "GND"
 						(effects
@@ -2492,10 +2491,9 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 17.78 -15.24 180)
+				(pin power_in line
+					(at -10.16 -25.4 90)
 					(length 5.08)
-					(hide yes)
 					(name "GND"
 						(effects
 							(font
@@ -2547,10 +2545,9 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 17.78 -15.24 180)
+				(pin power_in line
+					(at -7.62 -25.4 90)
 					(length 5.08)
-					(hide yes)
 					(name "GND"
 						(effects
 							(font
@@ -2602,10 +2599,9 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 17.78 -15.24 180)
+				(pin power_in line
+					(at -5.08 -25.4 90)
 					(length 5.08)
-					(hide yes)
 					(name "GND"
 						(effects
 							(font
@@ -2657,10 +2653,9 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 17.78 -15.24 180)
+				(pin power_in line
+					(at -2.54 -25.4 90)
 					(length 5.08)
-					(hide yes)
 					(name "GND"
 						(effects
 							(font
@@ -2712,10 +2707,9 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 17.78 -15.24 180)
+				(pin power_in line
+					(at 0 -25.4 90)
 					(length 5.08)
-					(hide yes)
 					(name "GND"
 						(effects
 							(font
@@ -2767,10 +2761,9 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 17.78 -15.24 180)
+				(pin power_in line
+					(at 2.54 -25.4 90)
 					(length 5.08)
-					(hide yes)
 					(name "GND"
 						(effects
 							(font
@@ -2786,10 +2779,9 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 17.78 -15.24 180)
+				(pin power_in line
+					(at 5.08 -25.4 90)
 					(length 5.08)
-					(hide yes)
 					(name "GND"
 						(effects
 							(font
@@ -2823,10 +2815,9 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 17.78 -15.24 180)
+				(pin power_in line
+					(at 7.62 -25.4 90)
 					(length 5.08)
-					(hide yes)
 					(name "GND"
 						(effects
 							(font
@@ -2878,10 +2869,9 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 17.78 -15.24 180)
+				(pin power_in line
+					(at 10.16 -25.4 90)
 					(length 5.08)
-					(hide yes)
 					(name "GND"
 						(effects
 							(font
@@ -2916,7 +2906,7 @@
 					)
 				)
 				(pin power_in line
-					(at 17.78 -17.78 180)
+					(at 12.7 -25.4 90)
 					(length 5.08)
 					(name "EP"
 						(effects
@@ -2934,7 +2924,7 @@
 					)
 				)
 				(pin passive line
-					(at 17.78 -17.78 180)
+					(at 12.7 -25.4 90)
 					(length 5.08)
 					(hide yes)
 					(name "EP"
@@ -2953,7 +2943,7 @@
 					)
 				)
 				(pin passive line
-					(at 17.78 -17.78 180)
+					(at 12.7 -25.4 90)
 					(length 5.08)
 					(hide yes)
 					(name "EP"
@@ -2972,7 +2962,7 @@
 					)
 				)
 				(pin passive line
-					(at 17.78 -17.78 180)
+					(at 12.7 -25.4 90)
 					(length 5.08)
 					(hide yes)
 					(name "EP"
@@ -2991,7 +2981,7 @@
 					)
 				)
 				(pin passive line
-					(at 17.78 -17.78 180)
+					(at 12.7 -25.4 90)
 					(length 5.08)
 					(hide yes)
 					(name "EP"
@@ -3010,7 +3000,7 @@
 					)
 				)
 				(pin passive line
-					(at 17.78 -17.78 180)
+					(at 12.7 -25.4 90)
 					(length 5.08)
 					(hide yes)
 					(name "EP"
@@ -3029,7 +3019,7 @@
 					)
 				)
 				(pin passive line
-					(at 17.78 -17.78 180)
+					(at 12.7 -25.4 90)
 					(length 5.08)
 					(hide yes)
 					(name "EP"
@@ -3048,7 +3038,7 @@
 					)
 				)
 				(pin passive line
-					(at 17.78 -17.78 180)
+					(at 12.7 -25.4 90)
 					(length 5.08)
 					(hide yes)
 					(name "EP"
@@ -3067,7 +3057,7 @@
 					)
 				)
 				(pin passive line
-					(at 17.78 -17.78 180)
+					(at 12.7 -25.4 90)
 					(length 5.08)
 					(hide yes)
 					(name "EP"
@@ -3086,7 +3076,7 @@
 					)
 				)
 				(pin passive line
-					(at 17.78 -17.78 180)
+					(at 12.7 -25.4 90)
 					(length 5.08)
 					(hide yes)
 					(name "EP"
@@ -3373,7 +3363,7 @@
 		)
 		(uuid "99173fe9-b10f-5d91-8a04-70c4c861a776")
 	)
-	(text "ADL5380 NOTES (DS Rev B)\n- VS 4.75–5.25 V on +5V_DEMOD; per-pin 100 pF C0G + 0.1 µF; budget ~250 mA (measure).\n- ENBL low = enabled (0R to GND). ADJ open for >5 GHz (DNP footprint to VS for IIP3 tuning).\n- RF: single-ended RX -> Johanson 5400BL15B050 balun -> series-resonant C0G DC blocks -> RFIP/RFIN.\n  Keep balun-to-pin traces < ~1.4 mm and symmetric.\n- LO: LO_P/LO_N already AC-coupled on MAX2871 sheet (C620/C621). No second DC block.\n- BB out: 50 Ω diff, CM ≈ VS-1.2 V with ADJ open. DNP diff load per pair. I/Q mapping: IHI(3)->I_P, ILO(4)->I_N,\n  QHI(16)->Q_P, QLO(15)->Q_N. RF: T701 pin 3 -> RX_BAL_P -> RFIP(22), pin 4 -> RX_BAL_N -> RFIN(21).\n  LO: LO_P -> LOIN(10), LO_N -> LOIP(9) (RF and LO polarity picked for crossing-free routing).\n  Swapping the I or the Q pair (not both) flips the Doppler sign;\n  swapping the RF or LO pair inverts I and Q together and does not.\n- EP: thermal vias + windowpane paste (layout).\n- +5V_RF comes from LDO303 (TPS7A8300, 5.0 V) on the Regulators sheet. Pin 12 NC: do not connect."
+	(text "ADL5380 NOTES (DS Rev B)\n- VS 4.75–5.25 V on +5V_DEMOD; per-pin 100 pF C0G + 0.1 µF; budget ~250 mA (measure).\n- ENBL low = enabled (0R to GND). ADJ open for >5 GHz (DNP footprint to VS for IIP3 tuning).\n- RF: single-ended RX -> Johanson 5400BL15B050 balun -> series-resonant C0G DC blocks -> RFIP/RFIN.\n  Keep balun-to-pin traces < ~1.4 mm and symmetric.\n- LO: LO_P/LO_N already AC-coupled on MAX2871 sheet (C620/C621). No second DC block.\n- BB out: 50 Ω diff, CM ≈ VS-1.2 V with ADJ open. DNP diff load per pair. I/Q mapping: IHI(3)->I_P, ILO(4)->I_N,\n  QHI(16)->Q_P, QLO(15)->Q_N. RF: T701 pin 3 -> RX_BAL_P -> RFIP(22), pin 4 -> RX_BAL_N -> RFIN(21).\n  LO: LO_P -> LOIN(10), LO_N -> LOIP(9) (RF and LO polarity picked for crossing-free routing).\n  Swapping the I or the Q pair (not both) flips the Doppler sign;\n  swapping the RF or LO pair inverts I and Q together and does not.\n- GND1-4 pins 1, 2, 5, 8, 11, 14, 17, 18, 20, 23 and EP (DS Table 3) are drawn separately on the symbol bottom; each pin gets its own GND via.\n  EP: nine-via array per DS Figure 104 + windowpane paste. T701 GND pins 2 and 5 (Johanson pinout) both to GND.\n- +5V_RF comes from LDO303 (TPS7A8300, 5.0 V) on the Regulators sheet. Pin 12 NC: do not connect."
 		(exclude_from_sim no)
 		(at 96.52 184.15 0)
 		(effects
@@ -3431,12 +3421,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "54af30a3-9811-5c10-8439-4b53ddca7367")
-	)
-	(junction
-		(at 208.28 157.48)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5cd8b6e7-fcb4-5a66-852d-68c1cb0eb556")
 	)
 	(junction
 		(at 241.3 167.64)
@@ -3676,16 +3660,6 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 157.48) (xy 208.28 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5a39d943-9793-5c53-8bf0-adb84633a309")
-	)
-	(wire
-		(pts
 			(xy 218.44 104.14) (xy 228.6 104.14)
 		)
 		(stroke
@@ -3873,16 +3847,6 @@
 			(type default)
 		)
 		(uuid "a9897e06-0b38-55cd-90b2-81f013cb7591")
-	)
-	(wire
-		(pts
-			(xy 208.28 154.94) (xy 208.28 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ae814dec-8250-5513-9c98-0776f31c1173")
 	)
 	(wire
 		(pts
@@ -6294,7 +6258,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 208.28 160.02 0)
+		(at 190.5 165.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6304,7 +6268,7 @@
 		(dnp no)
 		(uuid "7d23cc80-4fd5-5ed5-a803-c23955d745cf")
 		(property "Reference" "#PWR717"
-			(at 208.28 166.37 0)
+			(at 190.5 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6315,7 +6279,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 208.28 163.83 0)
+			(at 190.5 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6325,7 +6289,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 208.28 160.02 0)
+			(at 190.5 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6336,7 +6300,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 208.28 160.02 0)
+			(at 190.5 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6347,7 +6311,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 208.28 160.02 0)
+			(at 190.5 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7873,7 +7837,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RF_Converter:Balun_Johanson_5400BL15B050E"
+		(property "Footprint" "cwradar:Balun_Johanson_5400BL15B050E"
 			(at 129.54 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -8123,6 +8087,96 @@
 				)
 			)
 		)
+	)
+	(wire
+		(pts
+			(xy 177.8 165.1) (xy 203.2 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47ecc404-a769-49bb-b0d0-ff0b5232a699")
+	)
+	(junction
+		(at 180.34 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0ad018db-321b-4e9f-a566-11b18ea36454")
+	)
+	(junction
+		(at 182.88 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "86756e8b-f2b4-4564-bef5-7b0f2b7b67c5")
+	)
+	(junction
+		(at 185.42 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c972f6c5-7ffa-4259-8d78-30fe97d1d2a0")
+	)
+	(junction
+		(at 187.96 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9d15bf49-996d-449f-b0dd-5ca1bea29254")
+	)
+	(junction
+		(at 190.5 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a8b76fcf-10f6-48f8-8c33-1244d2b15254")
+	)
+	(junction
+		(at 193.04 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3e190f58-7b91-4e3b-a687-b7af9b07c55b")
+	)
+	(junction
+		(at 195.58 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4ab9ddfa-aee5-46a4-8bfd-2f7c7e6e4a5b")
+	)
+	(junction
+		(at 198.12 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ba214270-dd15-4764-967e-b571f064c40f")
+	)
+	(junction
+		(at 200.66 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c3432982-e204-4dbd-8183-b0f212e27269")
+	)
+	(wire
+		(pts
+			(xy 132.08 121.92) (xy 132.08 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ba63aad-6a56-4546-9688-55bbf169c43d")
+	)
+	(wire
+		(pts
+			(xy 132.08 119.38) (xy 127 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afe924e3-a46c-4af5-b3b2-4e38c904c442")
+	)
+	(junction
+		(at 127 119.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a3de60e5-dfbc-4412-8fb6-acd3d7007f06")
 	)
 	(sheet_instances
 		(path "/"

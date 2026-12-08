@@ -82,6 +82,7 @@ if not have("5400BL15B050"):
     tr = open(f"{STD}/Transformer.kicad_sym", encoding="utf-8").read()
     b = block(tr, "5400BL15B050")
     b = set_prop(b, "Reference", "T")
+    b = set_prop(b, "Footprint", "cwradar:Balun_Johanson_5400BL15B050E")  # cwradar copy with a 3D model (2026-12-08)
     tmpl = re.search(r'\n\t\t\(property "Datasheet" .*?\n\t\t\)', b, re.S).group(0)
     extra = ""
     for k, v in [("Manufacturer", "Johanson Technology"), ("Mfg Part #", "5400BL15B050E"),

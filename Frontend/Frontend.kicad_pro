@@ -63,7 +63,7 @@
           "min_clearance": 0.5,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
-          "pad_connection": 1,
+          "pad_connection": 2,
           "remove_islands": 0,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
@@ -74,6 +74,11 @@
           "gap": 0.0,
           "via_gap": 0.0,
           "width": 0.0
+        },
+        {
+          "gap": 0.12,
+          "via_gap": 0.25,
+          "width": 0.2
         }
       ],
       "drc_exclusions": [],
@@ -213,7 +218,12 @@
         }
       ],
       "track_widths": [
-        0.0
+        0.0,
+        0.2,
+        0.29,
+        0.4,
+        0.5,
+        1.0
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -245,6 +255,10 @@
         {
           "diameter": 0.0,
           "drill": 0.0
+        },
+        {
+          "diameter": 0.6,
+          "drill": 0.3
         }
       ],
       "zones_allow_external_fillets": false
@@ -711,36 +725,20 @@
         "pattern": "*/ESP_DN"
       },
       {
-        "netclass": "USB_90",
-        "pattern": "*/CHG_DP"
-      },
-      {
-        "netclass": "USB_90",
-        "pattern": "*/CHG_DN"
-      },
-      {
         "netclass": "PWR_BATT",
         "pattern": "+VBUS"
       },
       {
         "netclass": "PWR_BATT",
-        "pattern": "+VBAT"
+        "pattern": "+VIN"
       },
       {
         "netclass": "PWR_BATT",
-        "pattern": "+VSYS"
+        "pattern": "*/Power_Input/BENCH_IN"
       },
       {
         "netclass": "PWR_BATT",
-        "pattern": "*/Battery_Charger/BATT_*"
-      },
-      {
-        "netclass": "PWR_BATT",
-        "pattern": "*/Battery_Charger/CHG_PMID"
-      },
-      {
-        "netclass": "PWR_BATT",
-        "pattern": "*/Battery_Charger/CHG_SW"
+        "pattern": "*/Power_Input/VIN_OR"
       },
       {
         "netclass": "ANALOG_BB",
@@ -889,7 +887,7 @@
         "uuid": "b0666bf5-aed6-40cf-96a3-97fbd780bef0"
       }
     ],
-    "used_designators": "#PWR1,PLL1,U1-4",
+    "used_designators": "#PWR1,#PWR1105-1115,ADC1101,C1101-1106,PLL1,R1101-1102,U1-4",
     "variants": []
   },
   "sheets": [
@@ -899,7 +897,7 @@
     ],
     [
       "e5e52606-975f-563b-9bcb-7c3ef0131eff",
-      "Battery_Charger"
+      "Power_Input"
     ],
     [
       "e0beed7e-c4e9-51f0-a533-ea66ed93453e",

@@ -12,7 +12,7 @@
 		(comment 1 "Carter Cattadoris")
 	)
 	(lib_symbols)
-	(text "LAYOUT_NOTES (record only; layout by Carter)\n- Floorplan: RF zone at one end (Synthesizer, Receiver, both RF connectors, J301 beside the RX connector).\n  Baseband and ADC in the middle, I and Q side by side as mirror images. Power and digital at the far end,\n  both bucks and the charger farthest from RF and baseband. ESP32 at the edge opposite the RF zone,\n  antenna keepout clear of copper on all layers.\n- Baseband: lay out Q as an exact copy of I (multichannel / repeat layout). Star-route VREF_BUF within each channel.\n- Power path: +VBUS, +VSYS, +VBAT as pours or >= 1.0 mm traces. Keep the BQ25883 SW loop and both buck SW loops\n  minimal. No analog nets under or adjacent to any SW node or inductor.\n- USB: BQ25883 D+/D- stubs (R202/R203) < 5 mm. Keep pour >= 0.5 mm from the pair.\n- Placement: RT201 right next to J201 (pack location). 33R display / I2S series resistors at the ESP32 end.\n- Exposed pads (BQ25883, TPS7A8300 x4): thermal vias, windowpane paste. RGR EP: TI land 2.05 mm, KiCad fp 2.0 mm.\n- Thermal: LDO305 (+3V3_SYN) dissipates ~0.46 W. GND pad-via array to L2."
+	(text "LAYOUT_NOTES (record only; layout by Carter)\n- Floorplan: RF zone at one end (Synthesizer, Receiver, both RF connectors, J301 beside the RX connector).\n  Baseband and ADC in the middle, I and Q side by side as mirror images. Power and digital at the far end,\n  both bucks farthest from RF and baseband. ESP32 at the edge opposite the RF zone,\n  antenna keepout clear of copper on all layers.\n- Baseband: lay out Q as an exact copy of I (multichannel / repeat layout). Star-route VREF_BUF within each channel.\n- Power path: +VBUS, VIN_OR, +VIN as pours or >= 1.0 mm traces (2 A). Keep both buck SW loops\n  minimal. No analog nets under or adjacent to any SW node or inductor.\n- USB: keep pour >= 0.5 mm from the D+/D- pair. R204/R206 (Rd) and D205 next to USB201.\n- Placement: 33R I2S series resistors at the ESP32 end. J501 light-gate header at a board edge, ESD501 right at it.\n- Exposed pads (TPS7A8300 x4): thermal vias, windowpane paste. RGR EP: TI land 2.05 mm, KiCad fp 2.0 mm.\n- Thermal: LDO305 (+3V3_SYN) dissipates ~0.46 W. GND pad-via array to L2."
 		(exclude_from_sim no)
 		(at 20.32 205.74 0)
 		(effects
@@ -39,16 +39,7 @@
 		)
 		(uuid "0471c027-5956-5881-ae59-740992ec9ec2")
 	)
-	(wire
-		(pts
-			(xy 137.16 99.06) (xy 167.64 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0b3fc0c3-bf20-5af1-bd0f-d37d177cceb7")
-	)
+
 	(wire
 		(pts
 			(xy 152.4 86.36) (xy 167.64 86.36)
@@ -149,16 +140,7 @@
 		)
 		(uuid "53163524-1fd6-5d06-8c51-94b6249b9c19")
 	)
-	(wire
-		(pts
-			(xy 66.04 66.04) (xy 96.52 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5655fe2c-5719-5787-9e0c-33beb6ccf089")
-	)
+
 	(wire
 		(pts
 			(xy 66.04 50.8) (xy 96.52 50.8)
@@ -229,16 +211,7 @@
 		)
 		(uuid "80ee7e82-3bdd-5f7d-821c-a36e3ad3d455")
 	)
-	(wire
-		(pts
-			(xy 137.16 104.14) (xy 167.64 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8e319b0b-2b1d-5a13-a7ff-ab6577d61c4c")
-	)
+
 	(wire
 		(pts
 			(xy 137.16 66.04) (xy 167.64 66.04)
@@ -259,56 +232,10 @@
 		)
 		(uuid "94f0e90a-1561-5dc8-b9fd-a770c7359cc8")
 	)
-	(wire
-		(pts
-			(xy 66.04 71.12) (xy 96.52 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "96cdb39c-63c7-5062-b8b4-d402cec7f111")
-	)
-	(wire
-		(pts
-			(xy 137.16 101.6) (xy 167.64 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "96dd328d-5c52-517e-810a-76ce9966eea0")
-	)
-	(wire
-		(pts
-			(xy 355.6 63.5) (xy 355.6 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9920127e-b13d-5112-80e5-bf28aaab35d3")
-	)
-	(wire
-		(pts
-			(xy 137.16 96.52) (xy 167.64 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9e3d55ee-5428-5b68-b9f0-b81a7a1e64bf")
-	)
-	(wire
-		(pts
-			(xy 208.28 91.44) (xy 215.9 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a03e3711-f9f1-5cd8-991e-db1ac78180db")
-	)
+
+
+
+
 	(wire
 		(pts
 			(xy 152.4 71.12) (xy 167.64 71.12)
@@ -331,7 +258,7 @@
 	)
 	(wire
 		(pts
-			(xy 345.44 63.5) (xy 355.6 63.5)
+			(xy 345.44 63.5) (xy 370.84 63.5)
 		)
 		(stroke
 			(width 0)
@@ -339,16 +266,7 @@
 		)
 		(uuid "a2b13189-b6a2-5b60-bee3-c805ca83d978")
 	)
-	(wire
-		(pts
-			(xy 66.04 55.88) (xy 96.52 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a4186745-be60-57b2-bfdb-992c8eeb9ea3")
-	)
+
 	(wire
 		(pts
 			(xy 137.16 116.84) (xy 370.84 116.84)
@@ -381,34 +299,15 @@
 	)
 	(wire
 		(pts
-			(xy 355.6 50.8) (xy 370.84 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bf0f0f72-16e9-504f-a1b3-ef128bd95f60")
-	)
-	(wire
-		(pts
 			(xy 345.44 38.1) (xy 370.84 38.1)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ce128f12-29e1-55dd-99c5-949f213d3757")
+		(uuid "d03b8b53-68df-43df-acce-228e25882fee")
 	)
-	(wire
-		(pts
-			(xy 137.16 93.98) (xy 167.64 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d29ff62a-f8f8-5a5d-b534-8741b6977a5e")
-	)
+
 	(wire
 		(pts
 			(xy 208.28 45.72) (xy 238.76 45.72)
@@ -419,26 +318,8 @@
 		)
 		(uuid "e2047fca-cf97-5471-a392-922e9214aeec")
 	)
-	(wire
-		(pts
-			(xy 66.04 60.96) (xy 96.52 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e4e8d871-3318-5a61-9550-5a110f81d074")
-	)
-	(wire
-		(pts
-			(xy 208.28 93.98) (xy 215.9 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "edabb05a-6e8b-5311-aeff-b9fe5c74dad1")
-	)
+
+
 	(wire
 		(pts
 			(xy 66.04 45.72) (xy 96.52 45.72)
@@ -459,46 +340,10 @@
 		)
 		(uuid "f72a8f7c-70b5-5e36-8c0c-ee606127e336")
 	)
-	(label "I2C_SDA"
-		(at 215.9 91.44 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "0a7d5b20-eece-5708-90db-873e60e682f0")
-	)
-	(label "I2C_SCL"
-		(at 81.28 71.12 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "17c003c0-0bec-5ea3-958e-f6dd9daca07f")
-	)
-	(label "I2C_SDA"
-		(at 81.28 66.04 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "311c5136-5975-5754-8841-d48e4fc8c7eb")
-	)
-	(label "I2C_SCL"
-		(at 215.9 93.98 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "91ff7cce-f3e7-5b7b-b9b5-94e410731b76")
-	)
+
+
+
+
 	(sheet
 		(at 20.32 160.02)
 		(size 45.72 25.4)
@@ -593,59 +438,9 @@
 				(justify left)
 			)
 		)
-		(pin "DISP_SCK" input
+		(pin "LIGHT_GATE" output
 			(at 167.64 91.44 180)
 			(uuid "5d56a9c0-ca1b-5331-a0a9-c3fb65575b8d")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "DISP_MOSI" input
-			(at 167.64 93.98 180)
-			(uuid "e8240cec-8d46-58e0-887d-6161aab6bbcf")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "DISP_CS" input
-			(at 167.64 96.52 180)
-			(uuid "9d15e3be-9263-5177-9276-9d888d1088e5")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "DISP_DC" input
-			(at 167.64 99.06 180)
-			(uuid "d06e29c9-68a9-55f3-ab38-a5be00416817")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "DISP_RST" input
-			(at 167.64 101.6 180)
-			(uuid "0f163c44-b854-52a3-a758-16055d763421")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "DISP_BL" input
-			(at 167.64 104.14 180)
-			(uuid "d49c95f4-990f-5df6-8b7e-913364b48b38")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -681,26 +476,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-		(pin "I2C_SDA" bidirectional
-			(at 208.28 91.44 0)
-			(uuid "fd15316c-f7c9-5b94-a5ac-72df34652cc6")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "I2C_SCL" bidirectional
-			(at 208.28 93.98 0)
-			(uuid "8271e950-7f7b-5090-8d6c-f78e158f5180")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 		(instances
@@ -905,49 +680,9 @@
 				(justify left)
 			)
 		)
-		(pin "CC1_SENSE" input
+		(pin "VIN_SENSE" input
 			(at 96.52 50.8 180)
 			(uuid "73152b6a-6199-5d6d-a7c0-15f319288887")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "CC2_SENSE" input
-			(at 96.52 55.88 180)
-			(uuid "06c47a1d-c972-57d5-b287-1f8a71177231")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "CHG_INT" input
-			(at 96.52 60.96 180)
-			(uuid "62ee9999-7847-5921-b52b-3b85de7687ea")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "I2C_SDA" bidirectional
-			(at 96.52 66.04 180)
-			(uuid "7f53e6cd-523b-5ef4-8eb7-9323afbc5097")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "I2C_SCL" bidirectional
-			(at 96.52 71.12 180)
-			(uuid "daaca71b-4ba8-54d6-b92a-a8a4fea3b924")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1035,59 +770,9 @@
 				(justify right)
 			)
 		)
-		(pin "DISP_SCK" output
+		(pin "LIGHT_GATE" input
 			(at 137.16 91.44 0)
 			(uuid "379dffce-d29f-503b-8495-85f749763065")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "DISP_MOSI" output
-			(at 137.16 93.98 0)
-			(uuid "baeb8b5a-550c-56d6-981e-40db7ca70b43")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "DISP_CS" output
-			(at 137.16 96.52 0)
-			(uuid "1c0fe143-d113-55ac-9c12-541b33875938")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "DISP_DC" output
-			(at 137.16 99.06 0)
-			(uuid "c6ffb05e-da72-585e-91b0-f73f1ba1a50b")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "DISP_RST" output
-			(at 137.16 101.6 0)
-			(uuid "c9857b87-2b60-5d2f-8e13-cfd9e043d813")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "DISP_BL" output
-			(at 137.16 104.14 0)
-			(uuid "9e8d91c3-0aad-5d2e-9c23-381407a94b1e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1212,7 +897,7 @@
 			)
 		)
 		(pin "ADC_L" input
-			(at 370.84 38.1 180)
+			(at 370.84 63.5 180)
 			(uuid "5a6d89a5-2ebd-5dbe-b995-475f62f1509f")
 			(effects
 				(font
@@ -1222,7 +907,7 @@
 			)
 		)
 		(pin "ADC_R" input
-			(at 370.84 50.8 180)
+			(at 370.84 38.1 180)
 			(uuid "89cfcab4-c224-5c51-a402-ab3d1c023a4b")
 			(effects
 				(font
@@ -1609,7 +1294,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "e5e52606-975f-563b-9bcb-7c3ef0131eff")
-		(property "Sheetname" "Battery_Charger"
+		(property "Sheetname" "Power_Input"
 			(at 20.32 29.7684 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1620,7 +1305,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "battery_charger.kicad_sch"
+		(property "Sheetfile" "power_input.kicad_sch"
 			(at 20.32 81.8684 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1651,49 +1336,9 @@
 				(justify right)
 			)
 		)
-		(pin "CC1_SENSE" output
+		(pin "VIN_SENSE" output
 			(at 66.04 50.8 0)
 			(uuid "b94b9cef-7588-5f3c-97b2-d5ba22f652a9")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "CC2_SENSE" output
-			(at 66.04 55.88 0)
-			(uuid "c8b1fe46-f97b-5432-9d84-5a267e6a4b4d")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "CHG_INT" output
-			(at 66.04 60.96 0)
-			(uuid "e8582aca-84f7-588a-8da9-8221ffda0ffc")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "I2C_SDA" bidirectional
-			(at 66.04 66.04 0)
-			(uuid "e5a8200f-0e1d-50de-afcb-db984b4c5b30")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "I2C_SCL" bidirectional
-			(at 66.04 71.12 0)
-			(uuid "d7ddbb3f-7e19-5624-b8e7-306d9fc140c7")
 			(effects
 				(font
 					(size 1.27 1.27)

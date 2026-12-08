@@ -226,20 +226,22 @@ wire((TX, 35.56), (TX, 111.76))
 wire((TX, 38.1), (22.86, 38.1))
 vpart("C1", "cwradar:10u", 22.86, 41.91); gnd(22.86, 45.72)
 
+# No branch caps on the 0R links: each pin already has its own 1u at the IC (DS Rev 4 p.29,
+# star with one bulk cap at the central node + one bypass per pin). REF keeps the RC filter
+# cap C4 plus one 100n bypass at the TCXO (CTS TCXO user guide: 0.1u at Vcc).
 rows = [  # y, ref, part, rail, branch caps [(ref, part, x)]
-    (40.64, "R1", "cwradar:0R", "+3V3_SYN_RF", [("C2", "cwradar:1u", 50.8)]),
-    (58.42, "R18", "cwradar:0R", "+3V3_SYN_VCO", [("C25", "cwradar:1u", 50.8)]),
-    (76.2, "R2", "cwradar:0R", "+3V3_SYN_PLL", [("C3", "cwradar:1u", 50.8)]),
-    (93.98, "R3", "cwradar:0R", "+3V3_SYN_DIG", [("C28", "cwradar:1u", 50.8)]),
+    (40.64, "R1", "cwradar:0R", "+3V3_SYN_RF", []),
+    (58.42, "R18", "cwradar:0R", "+3V3_SYN_VCO", []),
+    (76.2, "R2", "cwradar:0R", "+3V3_SYN_PLL", []),
+    (93.98, "R3", "cwradar:0R", "+3V3_SYN_DIG", []),
     (111.76, "R4", "cwradar:10", "+3V3_SYN_REF", [("C4", "cwradar:10u", 50.8),
-                                             ("C5", "cwradar:100n", 60.96),
-                                             ("C6", "cwradar:10n", 71.12)]),
+                                             ("C5", "cwradar:100n", 60.96)]),
 ]
 for y, rref, rpart, rname, caps in rows:
     note = {"Note": "0R branch link, bead fallback footprint."} if rref == "R18" else None
     hpart(rref, rpart, 40.64, y, extra=note)
     wire((TX, y), (36.83, y))
-    fx = 78.74 if caps and len(caps) > 1 else 71.12
+    fx = 71.12
     wire((44.45, y), (50.8, y), (fx, y))
     rail(rname, 50.8, y)
     flag(fx, y)
@@ -424,7 +426,7 @@ box(92.71, 82.55, 302.26, 215.9, "MAX2871 SYNTHESIZER")
 
 # ===================================================================== notes
 text("MAX2871 NOTES (DS Rev 4)\n"
-     "- One 1u 10V X5R 0402 on every supply pin (C7-C9, C11-C13), branch caps C2/C3 and NOISE_FILT/BIAS_FILT/REG (C14-C16).\n"
+     "- One 1u 10V X5R 0402 on every supply pin (C7-C9, C11-C13) and NOISE_FILT/BIAS_FILT/REG (C14-C16). No branch caps (DS p.29 star).\n"
      "  Place each 1u directly at its pin, own GND via at or in the pad. Check the part's DC-bias curve at 3.3V; no Y5V.\n"
      "- C10: 2.2 pF GJM1555C1H2R2BB01D on VCC_RF (series-resonant ~5.8 GHz), closest to pin 16.\n"
      "- C18-C21 DC blocks: 2.2 pF GJM (series-resonant ~5.8 GHz). R5-R7 47R series: place at the ESP32 end.\n"
@@ -436,7 +438,7 @@ text("MAX2871 NOTES (DS Rev 4)\n"
      "  pass; set MTLD=1 (reg4 b10) and MUTEDEL=1 (reg3 b17) so outputs mute when unlocked. PDP=1.\n"
      "- VCC_VCO on dedicated branch +3V3_SYN_VCO (R18). Pull-up node HF caps C26/C27: 2.2 pF GJM.\n"
      "- R12 (50R term) or J2 (SMA monitor): populate one. J1/J2: Molex 73251-1153 edge-launch SMA.\n"
-     "- Bead-free star: R1-R3 0R 0603 branch links (fallback filter footprints). R4 10R + C4 10u = TCXO RC, fc ~1.6 kHz.\n"
+     "- Bead-free star: R1-R3 0R 0603 branch links (fallback filter footprints). R4 10R + C4 10u = TCXO RC, fc ~1.6 kHz. C5 100n at Y1 pin 4.\n"
      "- +3V3_SYN from dedicated low-noise LDO (TBD); LC/pi filter at LDO input if fed from a switcher. REF_25M from TCXO Y1 (CTS 525L25010ITR).\n"
      "- GND pins 8,9,11,18,21,27,31: own via each, not to EP. EP: >=9-via array.",
      96.52, 222.25, just="left top")

@@ -21,21 +21,21 @@
   "stock_2026_10_22": 344804
  },
  "61201021621": {
-  "manufacturer_dk": "Würth Elektronik",
+  "manufacturer_dk": "W\u00fcrth Elektronik",
   "digikey": "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/61201021621/2060590",
   "datasheet": "https://www.we-online.com/components/products/datasheet/61201021621.pdf",
   "digikey_pn": "732-2094-ND",
   "stock_2026_10_22": 31972
  },
  "74438357010": {
-  "manufacturer_dk": "Würth Elektronik",
+  "manufacturer_dk": "W\u00fcrth Elektronik",
   "digikey": "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/74438357010/6833535",
   "datasheet": "https://www.we-online.com/components/products/datasheet/74438357010.pdf",
   "digikey_pn": "732-11197-1-ND",
   "stock_2026_10_22": 26759
  },
  "74438357068": {
-  "manufacturer_dk": "Würth Elektronik",
+  "manufacturer_dk": "W\u00fcrth Elektronik",
   "digikey": "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/74438357068/6833542",
   "datasheet": "https://www.we-online.com/components/products/datasheet/74438357068.pdf",
   "digikey_pn": "732-11204-1-ND",
@@ -600,5 +600,110 @@
   "datasheet": "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM31C5C1E474JE01-01A-EN_PDF_CERAMICCAPACITORSMD",
   "digikey_pn": "490-GRM31C5C1E474JE01LCT-ND",
   "stock_2026_11_15": 84311
+ },
+ "MBR130T1G": {
+  "manufacturer_dk": "onsemi",
+  "digikey": "https://www.digikey.com/en/products/detail/onsemi/MBR130T1G/918582",
+  "datasheet": "https://www.onsemi.com/pdf/datasheet/mbr130t1-d.pdf",
+  "digikey_pn": "MBR130T1GOSCT-ND",
+  "stock_2026_12_08": 2232
+ },
+ "BAV70LT1G": {
+  "manufacturer_dk": "onsemi",
+  "digikey": "https://www.digikey.com/en/products/detail/onsemi/BAV70LT1G/918324",
+  "datasheet": "https://www.onsemi.com/pub/Collateral/BAV70LT1-D.PDF",
+  "digikey_pn": "BAV70LT1GOSCT-ND",
+  "stock_2026_12_08": 370161
+ },
+ "TPS25730DREFR": {
+  "manufacturer_dk": "Texas Instruments",
+  "digikey": "https://www.digikey.com/en/products/detail/texas-instruments/TPS25730DREFR/22147394",
+  "datasheet": "https://www.ti.com/lit/ds/symlink/tps25730.pdf",
+  "digikey_pn": "296-TPS25730DREFRCT-ND",
+  "stock_2026_12_08": 3619
+ },
+ "SMF15A-TP": {
+  "manufacturer_dk": "MCC (Micro Commercial Components)",
+  "digikey": "https://www.digikey.com/en/products/detail/mcc-micro-commercial-components/SMF15A-TP/5114151",
+  "datasheet": "https://www.mccsemi.com/pdf/Products/SMF5.0A_SMF200CA(SOD-123FL).pdf",
+  "digikey_pn": "SMF15A-TPMSCT-ND",
+  "stock_2026_12_08": 14694
+ },
+ "MMBZ15VALT1G": {
+  "manufacturer_dk": "onsemi",
+  "digikey": "https://www.digikey.com/en/products/detail/onsemi/MMBZ15VALT1G/919645",
+  "datasheet": "https://www.onsemi.com/pdf/datasheet/mmbz5v6alt1-d.pdf",
+  "digikey_pn": "MMBZ15VALT1GOSCT-ND",
+  "stock_2026_12_08": 32131
+ },
+ "0466002.NR": {
+  "manufacturer_dk": "Littelfuse Inc.",
+  "digikey": "https://www.digikey.com/en/products/detail/littelfuse-inc/0466002-NR/521338",
+  "datasheet": "https://www.littelfuse.com/assetdocs/fuse-466-datasheet?assetguid=DBE9BCD7-6072-4ADF-BF5B-D33E52A6B90F",
+  "digikey_pn": "F1457CT-ND",
+  "stock_2026_12_08": 13945
+ },
+ "GRM1555C1H221JA01D": {
+  "manufacturer_dk": "Murata Electronics",
+  "digikey": "https://www.digikey.com/en/products/detail/murata-electronics/GRM1555C1H221JA01D/587204",
+  "datasheet": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/8942/490_Chip_Multilayer_CAT2021_MLCC.pdf",
+  "digikey_pn": "490-1293-1-ND",
+  "stock_2026_12_08": 806521
+ },
+ "RC0402FR-0744K2L": {
+  "manufacturer_dk": "YAGEO",
+  "digikey": "https://www.digikey.com/en/products/detail/yageo/RC0402FR-0744K2L/5281023",
+  "datasheet": "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L",
+  "digikey_pn": "YAG3163CT-ND",
+  "stock_2026_12_08": 268071
+ },
+ "RC0402FR-0786K6L": {
+  "manufacturer_dk": "YAGEO",
+  "digikey": "https://www.digikey.com/en/products/detail/yageo/RC0402FR-0786K6L/5281109",
+  "datasheet": "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L",
+  "digikey_pn": "YAG3249CT-ND",
+  "stock_2026_12_08": 83234
+ },
+ "LQW15AN6N8G80D": {
+  "manufacturer_dk": "Murata Electronics",
+  "digikey": "https://www.digikey.com/en/products/detail/murata-electronics/LQW15AN6N8G80D/4905972",
+  "datasheet": "https://pim.murata.com/asset/pim4/inductor/JELF243A-0100_PDF_INDUCTOR",
+  "digikey_pn": "490-14714-1-ND",
+  "stock_2026_12_08": 2140
+ },
+ "PJ-102AH": {
+  "manufacturer_dk": "Same Sky (Formerly CUI Devices)",
+  "digikey": "https://www.digikey.com/en/products/detail/same-sky-formerly-cui-devices/PJ-102AH/408448",
+  "datasheet": "https://www.cuidevices.com/product/resource/pj-102ah.pdf",
+  "digikey_pn": "CP-102AH-ND",
+  "stock_2026_12_08": 98110
+ },
+ "O 50,0-JT32CT-A-K-3,3-LF": {
+  "manufacturer_dk": "Jauch Quartz",
+  "digikey": "https://www.digikey.com/en/products/detail/jauch-quartz/O-50-0-JT32CT-A-K-3-3-LF/16686110",
+  "datasheet": "https://www.jauch.com/downloadfile/JT32CT",
+  "digikey_pn": "1908-O50,0-JT32CT-A-K-3,3-LFCT-ND",
+  "stock_2026_12_08": 424
+ },
+ "SN74LVC1G34DBVR": {
+  "manufacturer_dk": "Texas Instruments",
+  "digikey": "https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC1G34DBVR/738115",
+  "datasheet": "https://www.ti.com/lit/ds/symlink/sn74lvc1g34.pdf",
+  "digikey_pn": "296-17893-1-ND",
+  "stock_2026_12_08": 55003
+ },
+ "B3B-PH-K-S": {
+  "manufacturer_dk": "JST Sales America Inc.",
+  "digikey": "https://www.digikey.com/en/products/detail/jst-sales-america-inc/B3B-PH-K-S/926612",
+  "datasheet": "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf",
+  "digikey_pn": "455-1705-ND",
+  "stock_2026_12_08": 28261
+ },
+ "KSC621J LFS": {
+  "manufacturer_dk": "Littelfuse/C&K",
+  "digikey": "https://www.digikey.com/en/products/detail/littelfuse-c-k/KSC621J-LFS/966019",
+  "datasheet": "https://www.ckswitches.com/media/1972/ksc6.pdf",
+  "digikey_pn": "108-KSC621JLFSCT-ND",
+  "stock_2026_12_08": 61045
  }
 }

@@ -6,7 +6,7 @@
 	(paper "A3")
 	(title_block
 		(title "MCU")
-		(date "2026-10-15")
+		(date "2026-12-08")
 		(rev "V1")
 		(company "Senior Design")
 		(comment 1 "Carter Cattadoris")
@@ -2798,7 +2798,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "SW_TACT"
+			(property "Value" "KSC621J"
 				(at 0 -1.524 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2808,7 +2808,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+			(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_KSC6xxJ"
 				(at 0 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2819,7 +2819,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://sten-eswitch-13110800-production.s3.amazonaws.com/system/asset/product_line/data_sheet/165/TL3342.pdf"
+			(property "Datasheet" "https://www.ckswitches.com/media/1972/ksc6.pdf"
 				(at 0 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2830,7 +2830,7 @@
 					)
 				)
 			)
-			(property "Description" "Tactile switch SPST-NO, SMD 4.2 x 3.2 mm"
+			(property "Description" "Tactile switch SPST-NO, sealed IP67, 6.2 x 6.2 mm, 7.7 mm actuator, 170 gf, J-lead SMD"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2841,7 +2841,7 @@
 					)
 				)
 			)
-			(property "Manufacturer" "E-Switch"
+			(property "Manufacturer" "C&K"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2852,7 +2852,7 @@
 					)
 				)
 			)
-			(property "Mfg Part #" "TL3342F160QG/TR"
+			(property "Mfg Part #" "KSC621J LFS"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2863,7 +2863,7 @@
 					)
 				)
 			)
-			(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/e-switch/TL3342F160QG-TR/379003"
+			(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/littelfuse-c-k/KSC621J-LFS/966019"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3170,7 +3170,7 @@
 		)
 		(uuid "c2c83f13-b070-53e2-b9bc-c3d1b4ec474a")
 	)
-	(text "4k7 I2C pull-ups (charger + display header): the only ones.\nEN_ANALOG 100k pull-down: LNA starts off."
+	(text "EN_ANALOG 100k pull-down: LNA and LDO303 start off."
 		(exclude_from_sim no)
 		(at 256.54 111.76 0)
 		(effects
@@ -3618,16 +3618,6 @@
 		)
 		(uuid "13b1ad31-6e31-5670-99b5-570a2c97c9c3")
 	)
-	(label "I2C_SCL"
-		(at 279.4 99.06 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "422c7230-9c9a-586b-9842-b7431061a3bc")
-	)
 	(label "ESP_LRCK"
 		(at 25.4 210.82 180)
 		(effects
@@ -3647,16 +3637,6 @@
 			(justify right bottom)
 		)
 		(uuid "4a0beaed-664a-5127-8525-578be02de064")
-	)
-	(label "I2C_SDA"
-		(at 266.7 99.06 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "4ad1cdb6-fc0b-5212-bb03-32fe9c6b51f4")
 	)
 	(label "ESP_BCK"
 		(at 25.4 203.2 180)
@@ -3818,17 +3798,6 @@
 		)
 		(uuid "f9d1d865-0f8e-5573-96fd-c80d1381f8ea")
 	)
-	(hierarchical_label "DISP_DC"
-		(shape output)
-		(at 205.74 137.16 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "0002839e-5411-56eb-9fb8-13b1d8cffccf")
-	)
 	(hierarchical_label "BTN1"
 		(shape input)
 		(at 175.26 137.16 180)
@@ -3840,17 +3809,6 @@
 		)
 		(uuid "00b3598a-7018-5abf-86eb-6734df23783e")
 	)
-	(hierarchical_label "DISP_MOSI"
-		(shape output)
-		(at 205.74 132.08 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "00bee37f-0120-5921-b5a9-8c8b25f81e58")
-	)
 	(hierarchical_label "I2S_LRCK"
 		(shape output)
 		(at 76.2 210.82 0)
@@ -3861,39 +3819,6 @@
 			(justify left)
 		)
 		(uuid "0114589f-770f-5d81-ba2e-c3329852cca9")
-	)
-	(hierarchical_label "I2C_SCL"
-		(shape bidirectional)
-		(at 175.26 132.08 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "014c911c-0c3f-5117-95fe-865759eac0ef")
-	)
-	(hierarchical_label "I2C_SDA"
-		(shape bidirectional)
-		(at 175.26 129.54 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "09d39715-89bb-5de9-99fe-d41b47ea28a3")
-	)
-	(hierarchical_label "DISP_RST"
-		(shape output)
-		(at 205.74 139.7 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "0ad6433e-a6be-5abc-a4f3-8ef98606bff2")
 	)
 	(hierarchical_label "SYN_RFOUT_EN"
 		(shape output)
@@ -3917,7 +3842,7 @@
 		)
 		(uuid "24bd6615-f9ea-52cc-b1f4-8b09c1e1ad4a")
 	)
-	(hierarchical_label "CC1_SENSE"
+	(hierarchical_label "VIN_SENSE"
 		(shape input)
 		(at 175.26 111.76 180)
 		(effects
@@ -4005,28 +3930,6 @@
 		)
 		(uuid "82ead425-b742-5d00-a383-219d7cf8079f")
 	)
-	(hierarchical_label "DISP_CS"
-		(shape output)
-		(at 205.74 134.62 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "84625e8a-924a-5c5e-9532-cb62e6970b37")
-	)
-	(hierarchical_label "CC2_SENSE"
-		(shape input)
-		(at 175.26 114.3 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "8a7909f9-a88c-525e-b628-879030c79d22")
-	)
 	(hierarchical_label "SYN_CE"
 		(shape output)
 		(at 175.26 147.32 180)
@@ -4038,17 +3941,6 @@
 		)
 		(uuid "8d978a74-6bad-53d5-aae0-5e1c73feda12")
 	)
-	(hierarchical_label "CHG_INT"
-		(shape input)
-		(at 175.26 134.62 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "91581bcd-8e12-53c3-b426-a1c8de955906")
-	)
 	(hierarchical_label "SYN_MOSI"
 		(shape output)
 		(at 175.26 121.92 180)
@@ -4059,17 +3951,6 @@
 			(justify right)
 		)
 		(uuid "a72a8b78-c9e4-56f2-9749-3bae148d6ee5")
-	)
-	(hierarchical_label "DISP_BL"
-		(shape output)
-		(at 205.74 147.32 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ceaea76e-9d06-509f-a81f-ce035837c60f")
 	)
 	(hierarchical_label "SYN_MISO"
 		(shape input)
@@ -4104,8 +3985,8 @@
 		)
 		(uuid "f8a047f3-4c92-5b4a-94bf-c243ed784ff0")
 	)
-	(hierarchical_label "DISP_SCK"
-		(shape output)
+	(hierarchical_label "LIGHT_GATE"
+		(shape input)
 		(at 205.74 129.54 0)
 		(effects
 			(font
@@ -5113,7 +4994,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SW_TACT"
+		(property "Value" "KSC621J"
 			(at 52.07 130.81 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5124,7 +5005,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_KSC6xxJ"
 			(at 55.88 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -5135,7 +5016,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://sten-eswitch-13110800-production.s3.amazonaws.com/system/asset/product_line/data_sheet/165/TL3342.pdf"
+		(property "Datasheet" "https://www.ckswitches.com/media/1972/ksc6.pdf"
 			(at 55.88 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -5143,10 +5024,9 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
+				) (hide yes))
 		)
-		(property "Description" "Tactile switch SPST-NO, SMD 4.2 x 3.2 mm"
+		(property "Description" "Tactile switch SPST-NO, sealed IP67, 6.2 x 6.2 mm, 7.7 mm actuator, 170 gf, J-lead SMD"
 			(at 55.88 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -5154,10 +5034,9 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
+				) (hide yes))
 		)
-		(property "Manufacturer" "E-Switch"
+		(property "Manufacturer" "C&K"
 			(at 55.88 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -5165,10 +5044,9 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
+				) (hide yes))
 		)
-		(property "Mfg Part #" "TL3342F160QG/TR"
+		(property "Mfg Part #" "KSC621J LFS"
 			(at 55.88 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -5176,10 +5054,9 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
+				) (hide yes))
 		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/e-switch/TL3342F160QG-TR/379003"
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/littelfuse-c-k/KSC621J-LFS/966019"
 			(at 55.88 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -5187,8 +5064,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
+				) (hide yes))
 		)
 		(property "Distributor Link 2" ""
 			(at 55.88 129.54 0)
@@ -5513,219 +5389,6 @@
 			(project "Frontend"
 				(path "/b0666bf5-aed6-40cf-96a3-97fbd780bef0/79fdb4ca-9c78-56b3-8de3-13218f55b758"
 					(reference "TP402")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "cwradar:4k7")
-		(at 266.7 95.25 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "752f2c24-6649-5935-9f7e-756519a3f890")
-		(property "Reference" "R408"
-			(at 269.24 93.98 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4k7"
-			(at 269.24 96.52 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 266.7 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
-			(at 266.7 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "4.7 kOhm ±1% 0402 thick film"
-			(at 266.7 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Vishay Dale"
-			(at 266.7 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mfg Part #" "CRCW04024K70FKED"
-			(at 266.7 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/vishay-dale/CRCW04024K70FKED/1178083"
-			(at 266.7 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor Link 2" ""
-			(at 266.7 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" ""
-			(at 266.7 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1de5fc3d-14b6-572b-96e2-0020225871ea")
-		)
-		(pin "2"
-			(uuid "49845d5b-ecd4-5109-980d-36fce2cbae42")
-		)
-		(instances
-			(project "Frontend"
-				(path "/b0666bf5-aed6-40cf-96a3-97fbd780bef0/79fdb4ca-9c78-56b3-8de3-13218f55b758"
-					(reference "R408")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "cwradar:+3V3_D")
-		(at 279.4 91.44 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7943738f-6ba9-5d1c-a3f6-a6d0674572a0")
-		(property "Reference" "#PWR411"
-			(at 279.4 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3_D"
-			(at 279.4 87.884 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 279.4 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 279.4 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3_D\""
-			(at 279.4 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d282f318-e759-5462-888f-21266b14adc9")
-		)
-		(instances
-			(project "Frontend"
-				(path "/b0666bf5-aed6-40cf-96a3-97fbd780bef0/79fdb4ca-9c78-56b3-8de3-13218f55b758"
-					(reference "#PWR411")
 					(unit 1)
 				)
 			)
@@ -7164,7 +6827,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SW_TACT"
+		(property "Value" "KSC621J"
 			(at 52.07 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7175,7 +6838,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342"
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_KSC6xxJ"
 			(at 55.88 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -7186,7 +6849,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://sten-eswitch-13110800-production.s3.amazonaws.com/system/asset/product_line/data_sheet/165/TL3342.pdf"
+		(property "Datasheet" "https://www.ckswitches.com/media/1972/ksc6.pdf"
 			(at 55.88 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -7194,10 +6857,9 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
+				) (hide yes))
 		)
-		(property "Description" "Tactile switch SPST-NO, SMD 4.2 x 3.2 mm"
+		(property "Description" "Tactile switch SPST-NO, sealed IP67, 6.2 x 6.2 mm, 7.7 mm actuator, 170 gf, J-lead SMD"
 			(at 55.88 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -7205,10 +6867,9 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
+				) (hide yes))
 		)
-		(property "Manufacturer" "E-Switch"
+		(property "Manufacturer" "C&K"
 			(at 55.88 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -7216,10 +6877,9 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
+				) (hide yes))
 		)
-		(property "Mfg Part #" "TL3342F160QG/TR"
+		(property "Mfg Part #" "KSC621J LFS"
 			(at 55.88 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -7227,10 +6887,9 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
+				) (hide yes))
 		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/e-switch/TL3342F160QG-TR/379003"
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/littelfuse-c-k/KSC621J-LFS/966019"
 			(at 55.88 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -7238,8 +6897,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
+				) (hide yes))
 		)
 		(property "Distributor Link 2" ""
 			(at 55.88 101.6 0)
@@ -7273,83 +6931,6 @@
 			(project "Frontend"
 				(path "/b0666bf5-aed6-40cf-96a3-97fbd780bef0/79fdb4ca-9c78-56b3-8de3-13218f55b758"
 					(reference "SW401")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "cwradar:+3V3_D")
-		(at 266.7 91.44 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e0c2cf89-902e-5def-b334-c9539a947728")
-		(property "Reference" "#PWR410"
-			(at 266.7 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3_D"
-			(at 266.7 87.884 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 266.7 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 266.7 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3_D\""
-			(at 266.7 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1a1855dc-f64a-579b-bddb-53a1b57a81bb")
-		)
-		(instances
-			(project "Frontend"
-				(path "/b0666bf5-aed6-40cf-96a3-97fbd780bef0/79fdb4ca-9c78-56b3-8de3-13218f55b758"
-					(reference "#PWR410")
 					(unit 1)
 				)
 			)
@@ -7509,141 +7090,41 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "cwradar:4k7")
-		(at 279.4 95.25 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f761fe42-b8de-52b6-8d54-323aef86c2a1")
-		(property "Reference" "R409"
-			(at 281.94 93.98 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4k7"
-			(at 281.94 96.52 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 279.4 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
-			(at 279.4 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "4.7 kOhm ±1% 0402 thick film"
-			(at 279.4 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Vishay Dale"
-			(at 279.4 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mfg Part #" "CRCW04024K70FKED"
-			(at 279.4 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/vishay-dale/CRCW04024K70FKED/1178083"
-			(at 279.4 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor Link 2" ""
-			(at 279.4 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" ""
-			(at 279.4 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "df2592b0-2b2b-5dbc-b3f2-45576594b0fb")
-		)
-		(pin "2"
-			(uuid "1f585ff8-fcd7-55d2-8281-f60995aaa7ed")
-		)
-		(instances
-			(project "Frontend"
-				(path "/b0666bf5-aed6-40cf-96a3-97fbd780bef0/79fdb4ca-9c78-56b3-8de3-13218f55b758"
-					(reference "R409")
-					(unit 1)
-				)
-			)
-		)
+	(no_connect
+		(at 175.26 114.3)
+		(uuid "92d749e0-36c3-4664-8f7f-880d4ee561db")
+	)
+	(no_connect
+		(at 175.26 134.62)
+		(uuid "52f64a8d-c95f-4fdb-add7-11c4b32c3d93")
+	)
+	(no_connect
+		(at 205.74 137.16)
+		(uuid "e974241b-c35d-4572-9ff4-7edb991135fd")
+	)
+	(no_connect
+		(at 205.74 132.08)
+		(uuid "fe6071dd-8a93-4686-926a-0c9944ed0d6b")
+	)
+	(no_connect
+		(at 175.26 132.08)
+		(uuid "c5464d11-dc54-4590-a29b-4ae81cb185bc")
+	)
+	(no_connect
+		(at 175.26 129.54)
+		(uuid "e57d6f8c-2d98-45e3-a4be-acfc784a84d5")
+	)
+	(no_connect
+		(at 205.74 139.7)
+		(uuid "0fd885e7-7851-4252-8442-8ce72c1a78dd")
+	)
+	(no_connect
+		(at 205.74 134.62)
+		(uuid "07a609b8-4bd3-4298-997c-80aa8bdbe4ac")
+	)
+	(no_connect
+		(at 205.74 147.32)
+		(uuid "83a73234-5f68-4c30-9813-364833f16281")
 	)
 	(sheet_instances
 		(path "/"

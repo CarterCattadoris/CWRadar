@@ -159,7 +159,7 @@ add("47u_POLY", b)
 for name, val, fp, desc, mfr, mpn in [
         ("1uH", "1uH", "Inductor_SMD:L_Wuerth_MAPI-4020", "1 µH shielded, Isat 7.4 A, 13.5 mΩ, WE-MAPI 4020", "Würth Elektronik", "74438357010"),
         ("6u8H", "6.8uH", "Inductor_SMD:L_Wuerth_MAPI-4020", "6.8 µH shielded, 3 A, 74 mΩ, WE-MAPI 4020", "Würth Elektronik", "74438357068"),
-        ("10uH", "10uH", "Inductor_SMD:L_Bourns_SRP7028A_7.3x6.6mm", "10 µH shielded, 3.5 A, 85 mΩ, SRP7028A", "Bourns", "SRP7028A-100M")]:
+        ("10uH", "10uH", "cwradar:L_Bourns_SRP7028A_7.3x6.6mm", "10 µH shielded, 3.5 A, 85 mΩ, SRP7028A", "Bourns", "SRP7028A-100M")]:
     add(name, fields(stock("Device:L", name), val, fp, desc, mfr, mpn, ref="L"))
 add("3A_FAST", fields(stock("Device:Fuse", "3A_FAST"), "3A", "Fuse:Fuse_1206_3216Metric",
                       "Fuse 3 A fast-acting, 32 VDC, 1206", "Littelfuse", "0466003.NR", ref="F"))
@@ -176,8 +176,10 @@ add("AO3401A", fields(stock("Transistor_FET:AO3401A", "AO3401A"), "AO3401A", "Pa
                       "P-MOSFET -30 V, -4 A, VGS ±12 V, SOT-23", "Alpha & Omega", "AO3401A", ref="Q"))
 add("2N7002K", fields(stock("Transistor_FET:2N7002K", "2N7002K"), "2N7002K", "Package_TO_SOT_SMD:SOT-23",
                       "N-MOSFET 60 V, 320 mA, ESD protected, SOT-23", "onsemi", "2N7002K", ref="Q"))
-add("SW_TACT", fields(stock("Switch:SW_Push", "SW_TACT"), "SW_TACT", "Button_Switch_SMD:SW_SPST_TL3342",
-                      "Tactile switch SPST-NO, SMD 4.2 x 3.2 mm", "E-Switch", "TL3342F160QG/TR", ref="SW"))
+# SW_TACT changed 2026-12-08 (Carter): C&K KSC621J LFS for all four buttons (was E-Switch TL3342).
+add("SW_TACT", fields(stock("Switch:SW_Push", "SW_TACT"), "KSC621J", "Button_Switch_SMD:SW_Push_1P1T_NO_CK_KSC6xxJ",
+                      "Tactile switch SPST-NO, sealed IP67, 6.2 x 6.2 mm, 7.7 mm actuator, 170 gf, J-lead SMD", "C&K",
+                      "KSC621J LFS", ref="SW"))
 add("SW_SLIDE", fields(stock("Switch:SW_SPDT", "SW_SLIDE"), "SW_SLIDE", "Button_Switch_THT:SW_Slide_SPDT_Straight_CK_OS102011MS2Q",
                        "Slide switch SPDT, 100 mA 12 V, THT", "C&K", "OS102011MS2QN1", ref="SW"))
 add("XH_2P", fields(stock("Connector_Generic:Conn_01x02", "XH_2P"), "XH_2P", "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical",
@@ -277,7 +279,7 @@ add("BQ25883RGET", ic(
 
 # TPS7A8300 (SBVS197F, Pin Functions): RGR VQFN-20, GND 8/18 + pad
 add("TPS7A8300RGRR", ic(
-    "TPS7A8300RGRR", "LDO", "TPS7A8300", "Package_DFN_QFN:QFN-20-1EP_3.5x3.5mm_P0.5mm_EP2x2mm_ThermalVias",
+    "TPS7A8300RGRR", "LDO", "TPS7A8300", "cwradar:QFN-20-1EP_3.5x3.5mm_P0.5mm_EP2x2mm_ThermalVias",  # cwradar copy: TI RGR 3D model (2026-12-08)
     "2 A low-noise LDO, ANY-OUT 0.8-3.95 V or adjustable to 5 V, VQFN-20 3.5x3.5", "Texas Instruments", "TPS7A8300RGRR",
     10.16, 12.7, -20.32,
     left=[("15", "IN", "power_in", 10.16), ("16", "IN", "passive", 10.16), ("17", "IN", "passive", 10.16),
@@ -324,6 +326,69 @@ if have("TCXO_2520"):
                                "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm",
                                "25 MHz TCXO, +/-1 ppm, 3.3 V, clipped sine, 3.2x2.5 mm (pin 1 VC/NC, 2 GND, 3 OUT, 4 VCC)",
                                "CTS-Frequency Controls", "525L25010ITR"))
+
+# Power input after the charger was dropped (2026-12-08): VBUS/VSYS OR into the 3V3 buck, SW301 to both ENs.
+# MBR130T1G (onsemi MBR130T1-D): SOD-123, pin 1 cathode (band), pin 2 anode; VF <= 0.45 V @ 0.7 A.
+add("MBR130T1G", fields(stock("Device:D_Schottky", "MBR130T1G"), "MBR130T1G", "Diode_SMD:D_SOD-123",
+                        "Schottky diode 30 V 1 A, VF 0.45 V @ 0.7 A, SOD-123", "onsemi", "MBR130T1G", ref="D"))
+# BAV70LT1G (onsemi BAV70LT1-D, SOT-23 style 9): 1 anode, 2 anode, 3 common cathode.
+add("BAV70LT1G", fields(stock("Diode:BAV70", "BAV70LT1G"), "BAV70LT1G", "Package_TO_SOT_SMD:SOT-23",
+                        "Dual switching diode, common cathode, 100 V 200 mA, SOT-23", "onsemi", "BAV70LT1G", ref="D"))
+
+# USB-C PD 9 V input (2026-12-08). TPS25730D (SLVSGP9 Table 5-1): stock KiCad symbol matches the pin table;
+# its merged pins (20-22 PPHV, 23-25 VBUS_IN, 32-33 VBUS, 34-35 GND) match the REF0038A footprint pads.
+add("TPS25730DREFR", fields(stock("Interface_USB:TPS25730D", "TPS25730DREFR"), "TPS25730D",
+                            "Package_DFN_QFN:Texas_REF0038A_WQFN-38-2EP_6x4mm_P0.4",
+                            "USB Type-C PD sink controller, integrated 7 A sink switch (PPHV), WQFN-38 (REF)",
+                            "Texas Instruments", "TPS25730DREFR", ref="U"))
+add("SMF15A", fields(stock("Device:D_Zener", "SMF15A"), "SMF15A", "Diode_SMD:D_SOD-123F",
+                     "TVS unidirectional 15 V standoff, 16.7 V min breakdown, 24.4 V clamp, SOD-123FL", "MCC",
+                     "SMF15A-TP", ref="D"))
+# MMBZ15VALT1G (onsemi MMBZ5V6ALT1-D, SOT-23 style 12): 1 cathode 1, 2 cathode 2, 3 common anode
+add("MMBZ15VALT1G", fields(stock("Device:D_Zener_Dual_CommonAnode_KKA", "MMBZ15VALT1G"), "MMBZ15VALT1G",
+                           "Package_TO_SOT_SMD:SOT-23", "Dual zener ESD, common anode, VRWM 12 V, VC 21 V, SOT-23",
+                           "onsemi", "MMBZ15VALT1G", ref="D"))
+add("2A_FAST", fields(stock("Device:Fuse", "2A_FAST"), "2A", "Fuse:Fuse_1206_3216Metric",
+                      "Fuse 2 A fast-acting, 63 VDC, 1206", "Littelfuse", "0466002.NR", ref="F"))
+cap("220p_C0G", "220p", "Capacitor_SMD:C_0402_1005Metric", "220 pF ±5% 50V C0G 0402", "Murata", "GRM1555C1H221JA01D")
+res("44k2", "44k2", R0402, "44.2 kOhm ±1% 0402 thick film", "YAGEO", "RC0402FR-0744K2L")
+res("86k6", "86k6", R0402, "86.6 kOhm ±1% 0402 thick film", "YAGEO", "RC0402FR-0786K6L")
+# +VIN power symbol: the board input rail (replaces +VSYS)
+if have("+VSYS"):
+    add("+VIN", set_prop(rename(block(text, "+VSYS"), "+VSYS", "+VIN"), "Value", "+VIN")
+        .replace('global label with name \\"+VSYS\\"', 'global label with name \\"+VIN\\"'))
+
+# MAX2871 RFOUTA RF-choke alternate (Carter, 2026-12-08): same 0402 pads as the 49R9 pull-ups.
+# Carter's SimSurfing check: ~300 ohm at 5.8 GHz, inductive up to ~7.5 GHz (floor 150 ohm, <= 0.5 dB loss).
+add("6n8H_RF", fields(stock("Device:L", "6n8H_RF"), "6.8nH", "Inductor_SMD:L_0402_1005Metric",
+                      "6.8 nH ±2% RF wire-wound, 1.45 A, 68 mΩ, SRF 7 GHz min, 0402", "Murata",
+                      "LQW15AN6N8G80D", ref="L"))
+
+# DC input jack (Carter, 2026-12-08): PD sink dropped; 9-12 V barrel input. Same Sky PJ-102AH datasheet p.2:
+# pin 1 center pin (+), pin 2 sleeve (GND), pin 3 switch; matches Connector:Barrel_Jack_Switch and the KiCad footprint.
+add("PJ-102AH", fields(stock("Connector:Barrel_Jack_Switch", "PJ-102AH"), "PJ-102AH",
+                       "cwradar:BarrelJack_CUI_PJ-102AH_Horizontal",
+                       "DC barrel jack, 2.0 mm center pin (5.5 x 2.1 mm plugs), 24 V 5 A, through-hole right angle",
+                       "Same Sky (CUI Devices)", "PJ-102AH", ref="J"))
+
+# 50 MHz reference (Carter list, 2026-12-08). Jauch JT32CT datasheet p.1: #1 e/d (weak internal pull-up, add an
+# external one), #2 GND, #3 output, #4 VDC: same pins as the CTS 525, and its 1.0 x 0.8 pads sit inside the 3225 footprint.
+if have("525L25010ITR"):
+    b = rename(block(text, "525L25010ITR"), "525L25010ITR", "JT32CT_50M")
+    b = b.replace('(name "NC"', '(name "E/D"', 1)
+    b = re.sub(r'\(pin no_connect (\w+)(\s+\(at [^)]*\)\s+\(length [^)]*\)\s+(?:\(hide yes\)\s+)?\(name "E/D")', r'(pin input \1\2', b)
+    b = re.sub(r'(\(pin input line\s+\(at -5\.08 0 0\)\s+\(length 2\.54\))\s+\(hide yes\)(\s+\(name "E/D")', r'\1\2', b)
+    add("JT32CT_50M", fields(b, "50MHz", "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm",
+        "50 MHz TCXO, +/-2.5 ppm, 3.3 V HCMOS, 3.2x2.5 mm (pin 1 E/D, 2 GND, 3 OUT, 4 VDD)", "Jauch Quartz",
+        "O 50,0-JT32CT-A-K-3,3-LF", ref="Y"))
+# SN74LVC1G34 DBV (TI SCES519O Table 4-1): 1 NC, 2 A, 3 GND, 4 Y, 5 VCC; Ioff (inputs safe unpowered).
+add("SN74LVC1G34DBVR", fields(stock("74xGxx:74LVC1G34", "SN74LVC1G34DBVR"), "74LVC1G34", "Package_TO_SOT_SMD:SOT-23-5",
+                              "Single buffer, non-inverting, 1.65-5.5 V, 24 mA, SOT-23-5", "Texas Instruments",
+                              "SN74LVC1G34DBVR", ref="U"))
+
+# Light-gate header (Carter, 2026-12-08): 3-pin JST PH, pin 1 +3V3_D, 2 GND, 3 OUT.
+add("PH_3P", fields(stock("Connector_Generic:Conn_01x03", "PH_3P"), "PH_3P", "Connector_JST:JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical",
+                   "JST PH 3-pin header, 2.0 mm, vertical, shrouded", "JST", "B3B-PH-K-S", ref="J"))
 
 out = text.rstrip()
 assert out.endswith(")")
