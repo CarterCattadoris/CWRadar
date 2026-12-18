@@ -321,6 +321,145 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "cwradar:+3V3_D"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+3V3_D"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+3V3_D\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+3V3_D_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3V3_D_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "cwradar:+3V3_SYN"
 			(power global)
 			(pin_numbers
@@ -2142,6 +2281,201 @@
 				(pin passive line
 					(at 0 -3.81 90)
 					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "cwradar:10k"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "10k"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "10. kOhm ±1% 0402 thick film"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "YAGEO"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mfg Part #" "RC0402FR-0710KL"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/RC0402FR-0710KL/726523"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Distributor Link 2" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "10k_0_1"
+				(rectangle
+					(start -1.016 2.54)
+					(end 1.016 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "10k_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
 					(name ""
 						(effects
 							(font
@@ -4614,6 +4948,224 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "cwradar:JT32CT_50M"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Y"
+				(at -5.08 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "50MHz"
+				(at 1.27 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm"
+				(at 11.43 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.jauch.com/downloadfile/JT32CT"
+				(at -2.54 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "50 MHz TCXO, +/-2.5 ppm, 3.3 V HCMOS, 3.2x2.5 mm (pin 1 E/D, 2 GND, 3 OUT, 4 VDD)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Jauch Quartz"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mfg Part #" "O 50,0-JT32CT-A-K-3,3-LF"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/jauch-quartz/O-50-0-JT32CT-A-K-3-3-LF/16686110"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Distributor Link 2" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "JT32CT_50M_0_1"
+				(rectangle
+					(start -5.08 5.08)
+					(end 5.08 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.905 -0.635) (xy -1.27 -0.635) (xy -1.27 0.635) (xy -0.635 0.635) (xy -0.635 -0.635) (xy 0 -0.635)
+						(xy 0 0.635) (xy 0.635 0.635) (xy 0.635 -0.635)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "JT32CT_50M_1_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "E/D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 7.62 270)
+					(length 2.54)
+					(name "Vcc"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "cwradar:MAX2871ETJ_T"
 			(pin_names
 				(offset 1.016)
@@ -5322,6 +5874,228 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "cwradar:SN74LVC1G34DBVR"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "74LVC1G34"
+				(at 5.08 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g34.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Single buffer, non-inverting, 1.65-5.5 V, 24 mA, SOT-23-5"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Texas Instruments"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mfg Part #" "SN74LVC1G34DBVR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC1G34DBVR/738115"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Distributor Link 2" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SN74LVC1G34DBVR_0_1"
+				(polyline
+					(pts
+						(xy -7.62 6.35) (xy -7.62 -6.35) (xy 5.08 0) (xy -7.62 6.35)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "SN74LVC1G34DBVR_1_1"
+				(pin free line
+					(at -2.54 -10.16 90)
+					(length 6.35)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -15.24 0 0)
+					(length 7.62)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -5.08 -10.16 90)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 12.7 0 180)
+					(length 7.62)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -5.08 10.16 270)
+					(length 5.08)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -5552,785 +6326,19 @@
 			)
 			(embedded_fonts no)
 		)
-	
-        	(symbol "cwradar:JT32CT_50M"
-    		(exclude_from_sim no)
-    		(in_bom yes)
-    		(on_board yes)
-    		(in_pos_files yes)
-    		(duplicate_pin_numbers_are_jumpers no)
-    		(property "Reference" "Y"
-    			(at -5.08 6.35 0)
-    			(show_name no)
-    			(do_not_autoplace no)
-    			(effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    				(justify left)
-    			)
-    		)
-    		(property "Value" "50MHz"
-    			(at 1.27 -6.35 0)
-    			(show_name no)
-    			(do_not_autoplace no)
-    			(effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    				(justify left)
-    			)
-    		)
-    		(property "Footprint" "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm"
-    			(at 11.43 -8.89 0)
-    			(show_name no)
-    			(do_not_autoplace no)
-    			(hide yes)
-    			(effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    		)
-    		(property "Datasheet" "https://www.jauch.com/downloadfile/JT32CT"
-    			(at -2.54 0 0)
-    			(show_name no)
-    			(do_not_autoplace no)
-    			(hide yes)
-    			(effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    		)
-    		(property "Description" "50 MHz TCXO, +/-2.5 ppm, 3.3 V HCMOS, 3.2x2.5 mm (pin 1 E/D, 2 GND, 3 OUT, 4 VDD)"
-    			(at 0 0 0)
-    			(show_name no)
-    			(do_not_autoplace no)
-    			(hide yes)
-    			(effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    		)
-    		(property "Manufacturer" "Jauch Quartz"
-    			(at 0 0 0)
-    			(show_name no)
-    			(do_not_autoplace no)
-    			(hide yes)
-    			(effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    		)
-    		(property "Mfg Part #" "O 50,0-JT32CT-A-K-3,3-LF"
-    			(at 0 0 0)
-    			(show_name no)
-    			(do_not_autoplace no)
-    			(hide yes)
-    			(effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    		)
-    		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/jauch-quartz/O-50-0-JT32CT-A-K-3-3-LF/16686110"
-    			(at 0 0 0)
-    			(show_name no)
-    			(do_not_autoplace no)
-    			(hide yes)
-    			(effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    		)
-    		(property "Distributor Link 2" ""
-    			(at 0 0 0)
-    			(show_name no)
-    			(do_not_autoplace no)
-    			(hide yes)
-    			(effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    		)
-    		(property "LCSC" ""
-    			(at 0 0 0)
-    			(show_name no)
-    			(do_not_autoplace no)
-    			(hide yes)
-    			(effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    		)
-    		(symbol "JT32CT_50M_0_1"
-    			(rectangle
-    				(start -5.08 5.08)
-    				(end 5.08 -5.08)
-    				(stroke
-    					(width 0.254)
-    					(type default)
-    				)
-    				(fill
-    					(type background)
-    				)
-    			)
-    			(polyline
-    				(pts
-    					(xy -1.905 -0.635) (xy -1.27 -0.635) (xy -1.27 0.635) (xy -0.635 0.635) (xy -0.635 -0.635) (xy 0 -0.635)
-    					(xy 0 0.635) (xy 0.635 0.635) (xy 0.635 -0.635)
-    				)
-    				(stroke
-    					(width 0)
-    					(type default)
-    				)
-    				(fill
-    					(type none)
-    				)
-    			)
-    		)
-    		(symbol "JT32CT_50M_1_1"
-    			(pin input line
-    				(at -5.08 0 0)
-    				(length 2.54)
-    				(name "E/D"
-    					(effects
-    						(font
-    							(size 1.27 1.27)
-    						)
-    					)
-    				)
-    				(number "1"
-    					(effects
-    						(font
-    							(size 1.27 1.27)
-    						)
-    					)
-    				)
-    			)
-    			(pin power_in line
-    				(at 0 -7.62 90)
-    				(length 2.54)
-    				(name "GND"
-    					(effects
-    						(font
-    							(size 1.27 1.27)
-    						)
-    					)
-    				)
-    				(number "2"
-    					(effects
-    						(font
-    							(size 1.27 1.27)
-    						)
-    					)
-    				)
-    			)
-    			(pin output line
-    				(at 7.62 0 180)
-    				(length 2.54)
-    				(name "OUT"
-    					(effects
-    						(font
-    							(size 1.27 1.27)
-    						)
-    					)
-    				)
-    				(number "3"
-    					(effects
-    						(font
-    							(size 1.27 1.27)
-    						)
-    					)
-    				)
-    			)
-    			(pin power_in line
-    				(at 0 7.62 270)
-    				(length 2.54)
-    				(name "Vcc"
-    					(effects
-    						(font
-    							(size 1.27 1.27)
-    						)
-    					)
-    				)
-    				(number "4"
-    					(effects
-    						(font
-    							(size 1.27 1.27)
-    						)
-    					)
-    				)
-    			)
-    		)
-    		(embedded_fonts no)
-    	)
-  
-        	(symbol "cwradar:10k"
-    		(pin_numbers
-    			(hide yes)
-    		)
-    		(pin_names
-    			(offset 0)
-    		)
-    		(exclude_from_sim no)
-    		(in_bom yes)
-    		(on_board yes)
-    		(in_pos_files yes)
-    		(duplicate_pin_numbers_are_jumpers no)
-    		(property "Reference" "R"
-    			(at 2.032 0 90)
-    			(show_name no)
-    			(do_not_autoplace no)
-    			(effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    		)
-    		(property "Value" "10k"
-    			(at 0 0 90)
-    			(show_name no)
-    			(do_not_autoplace no)
-    			(effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    		)
-    		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-    			(at -1.778 0 90)
-    			(show_name no)
-    			(do_not_autoplace no)
-    			(hide yes)
-    			(effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    		)
-    		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-    			(at 0 0 0)
-    			(show_name no)
-    			(do_not_autoplace no)
-    			(hide yes)
-    			(effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    		)
-    		(property "Description" "10. kOhm ±1% 0402 thick film"
-    			(at 0 0 0)
-    			(show_name no)
-    			(do_not_autoplace no)
-    			(hide yes)
-    			(effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    		)
-    		(property "Manufacturer" "YAGEO"
-    			(at 0 0 0)
-    			(show_name no)
-    			(do_not_autoplace no)
-    			(hide yes)
-    			(effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    		)
-    		(property "Mfg Part #" "RC0402FR-0710KL"
-    			(at 0 0 0)
-    			(show_name no)
-    			(do_not_autoplace no)
-    			(hide yes)
-    			(effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    		)
-    		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/RC0402FR-0710KL/726523"
-    			(at 0 0 0)
-    			(show_name no)
-    			(do_not_autoplace no)
-    			(hide yes)
-    			(effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    		)
-    		(property "Distributor Link 2" ""
-    			(at 0 0 0)
-    			(show_name no)
-    			(do_not_autoplace no)
-    			(hide yes)
-    			(effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    		)
-    		(property "LCSC" ""
-    			(at 0 0 0)
-    			(show_name no)
-    			(do_not_autoplace no)
-    			(hide yes)
-    			(effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    		)
-    		(property "ki_keywords" "R res resistor"
-    			(at 0 0 0)
-    			(show_name no)
-    			(do_not_autoplace no)
-    			(hide yes)
-    			(effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    		)
-    		(property "ki_fp_filters" "R_*"
-    			(at 0 0 0)
-    			(show_name no)
-    			(do_not_autoplace no)
-    			(hide yes)
-    			(effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    		)
-    		(symbol "10k_0_1"
-    			(rectangle
-    				(start -1.016 2.54)
-    				(end 1.016 -2.54)
-    				(stroke
-    					(width 0.254)
-    					(type default)
-    				)
-    				(fill
-    					(type none)
-    				)
-    			)
-    		)
-    		(symbol "10k_1_1"
-    			(pin passive line
-    				(at 0 3.81 270)
-    				(length 1.27)
-    				(name ""
-    					(effects
-    						(font
-    							(size 1.27 1.27)
-    						)
-    					)
-    				)
-    				(number "1"
-    					(effects
-    						(font
-    							(size 1.27 1.27)
-    						)
-    					)
-    				)
-    			)
-    			(pin passive line
-    				(at 0 -3.81 90)
-    				(length 1.27)
-    				(name ""
-    					(effects
-    						(font
-    							(size 1.27 1.27)
-    						)
-    					)
-    				)
-    				(number "2"
-    					(effects
-    						(font
-    							(size 1.27 1.27)
-    						)
-    					)
-    				)
-    			)
-    		)
-    		(embedded_fonts no)
-    	)
-  
-        	(symbol "cwradar:SN74LVC1G34DBVR"
-    		(exclude_from_sim no)
-    		(in_bom yes)
-    		(on_board yes)
-    		(in_pos_files yes)
-    		(duplicate_pin_numbers_are_jumpers no)
-    		(property "Reference" "U"
-    			(at 0 7.62 0)
-    			(show_name no)
-    			(do_not_autoplace no)
-    			(effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    		)
-    		(property "Value" "74LVC1G34"
-    			(at 5.08 -7.62 0)
-    			(show_name no)
-    			(do_not_autoplace no)
-    			(effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    		)
-    		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-    			(at 0 0 0)
-    			(show_name no)
-    			(do_not_autoplace no)
-    			(hide yes)
-    			(effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    		)
-    		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g34.pdf"
-    			(at 0 0 0)
-    			(show_name no)
-    			(do_not_autoplace no)
-    			(hide yes)
-    			(effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    		)
-    		(property "Description" "Single buffer, non-inverting, 1.65-5.5 V, 24 mA, SOT-23-5"
-    			(at 0 0 0)
-    			(show_name no)
-    			(do_not_autoplace no)
-    			(hide yes)
-    			(effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    		)
-    		(property "Manufacturer" "Texas Instruments"
-    			(at 0 0 0)
-    			(show_name no)
-    			(do_not_autoplace no)
-    			(hide yes)
-    			(effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    		)
-    		(property "Mfg Part #" "SN74LVC1G34DBVR"
-    			(at 0 0 0)
-    			(show_name no)
-    			(do_not_autoplace no)
-    			(hide yes)
-    			(effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    		)
-    		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC1G34DBVR/738115"
-    			(at 0 0 0)
-    			(show_name no)
-    			(do_not_autoplace no)
-    			(hide yes)
-    			(effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    		)
-    		(property "Distributor Link 2" ""
-    			(at 0 0 0)
-    			(show_name no)
-    			(do_not_autoplace no)
-    			(hide yes)
-    			(effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    		)
-    		(property "LCSC" ""
-    			(at 0 0 0)
-    			(show_name no)
-    			(do_not_autoplace no)
-    			(hide yes)
-    			(effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    		)
-    		(symbol "SN74LVC1G34DBVR_0_1"
-    			(polyline
-    				(pts
-    					(xy -7.62 6.35) (xy -7.62 -6.35) (xy 5.08 0) (xy -7.62 6.35)
-    				)
-    				(stroke
-    					(width 0.254)
-    					(type default)
-    				)
-    				(fill
-    					(type background)
-    				)
-    			)
-    		)
-    		(symbol "SN74LVC1G34DBVR_1_1"
-    			(pin free line
-    				(at -2.54 -10.16 90)
-    				(length 6.35)
-    				(name "NC"
-    					(effects
-    						(font
-    							(size 1.27 1.27)
-    						)
-    					)
-    				)
-    				(number "1"
-    					(effects
-    						(font
-    							(size 1.27 1.27)
-    						)
-    					)
-    				)
-    			)
-    			(pin input line
-    				(at -15.24 0 0)
-    				(length 7.62)
-    				(name ""
-    					(effects
-    						(font
-    							(size 1.27 1.27)
-    						)
-    					)
-    				)
-    				(number "2"
-    					(effects
-    						(font
-    							(size 1.27 1.27)
-    						)
-    					)
-    				)
-    			)
-    			(pin power_in line
-    				(at -5.08 -10.16 90)
-    				(length 5.08)
-    				(name "GND"
-    					(effects
-    						(font
-    							(size 1.27 1.27)
-    						)
-    					)
-    				)
-    				(number "3"
-    					(effects
-    						(font
-    							(size 1.27 1.27)
-    						)
-    					)
-    				)
-    			)
-    			(pin output line
-    				(at 12.7 0 180)
-    				(length 7.62)
-    				(name ""
-    					(effects
-    						(font
-    							(size 1.27 1.27)
-    						)
-    					)
-    				)
-    				(number "4"
-    					(effects
-    						(font
-    							(size 1.27 1.27)
-    						)
-    					)
-    				)
-    			)
-    			(pin power_in line
-    				(at -5.08 10.16 270)
-    				(length 5.08)
-    				(name "VCC"
-    					(effects
-    						(font
-    							(size 1.27 1.27)
-    						)
-    					)
-    				)
-    				(number "5"
-    					(effects
-    						(font
-    							(size 1.27 1.27)
-    						)
-    					)
-    				)
-    			)
-    		)
-    		(embedded_fonts no)
-    	)
-  
-        	(symbol "cwradar:+3V3_D"
-    		(power global)
-    		(pin_numbers
-    			(hide yes)
-    		)
-    		(pin_names
-    			(offset 0)
-    			(hide yes)
-    		)
-    		(exclude_from_sim no)
-    		(in_bom yes)
-    		(on_board yes)
-    		(in_pos_files yes)
-    		(duplicate_pin_numbers_are_jumpers no)
-    		(property "Reference" "#PWR"
-    			(at 0 -3.81 0)
-    			(show_name no)
-    			(do_not_autoplace no)
-    			(hide yes)
-    			(effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    		)
-    		(property "Value" "+3V3_D"
-    			(at 0 3.556 0)
-    			(show_name no)
-    			(do_not_autoplace no)
-    			(effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    		)
-    		(property "Footprint" ""
-    			(at 0 0 0)
-    			(show_name no)
-    			(do_not_autoplace no)
-    			(hide yes)
-    			(effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    		)
-    		(property "Datasheet" ""
-    			(at 0 0 0)
-    			(show_name no)
-    			(do_not_autoplace no)
-    			(hide yes)
-    			(effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    		)
-    		(property "Description" "Power symbol creates a global label with name \"+3V3_D\""
-    			(at 0 0 0)
-    			(show_name no)
-    			(do_not_autoplace no)
-    			(hide yes)
-    			(effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    		)
-    		(property "ki_keywords" "global power"
-    			(at 0 0 0)
-    			(show_name no)
-    			(do_not_autoplace no)
-    			(hide yes)
-    			(effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    		)
-    		(symbol "+3V3_D_0_1"
-    			(polyline
-    				(pts
-    					(xy -0.762 1.27) (xy 0 2.54)
-    				)
-    				(stroke
-    					(width 0)
-    					(type default)
-    				)
-    				(fill
-    					(type none)
-    				)
-    			)
-    			(polyline
-    				(pts
-    					(xy 0 2.54) (xy 0.762 1.27)
-    				)
-    				(stroke
-    					(width 0)
-    					(type default)
-    				)
-    				(fill
-    					(type none)
-    				)
-    			)
-    			(polyline
-    				(pts
-    					(xy 0 0) (xy 0 2.54)
-    				)
-    				(stroke
-    					(width 0)
-    					(type default)
-    				)
-    				(fill
-    					(type none)
-    				)
-    			)
-    		)
-    		(symbol "+3V3_D_1_1"
-    			(pin power_in line
-    				(at 0 0 90)
-    				(length 0)
-    				(name ""
-    					(effects
-    						(font
-    							(size 1.27 1.27)
-    						)
-    					)
-    				)
-    				(number "1"
-    					(effects
-    						(font
-    							(size 1.27 1.27)
-    						)
-    					)
-    				)
-    			)
-    		)
-    		(embedded_fonts no)
-    	)
-  )
+	)
+	(rectangle
+		(start 92.71 22.86)
+		(end 254 78.74)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "1e2a9c38-c6ec-43da-b920-1a93d9770db2")
+	)
 	(rectangle
 		(start 12.7 219.71)
 		(end 88.9 267.97)
@@ -6390,6 +6398,21 @@
 		)
 		(uuid "63e588e4-9953-5449-84df-44fe3b01d380")
 	)
+	(text "50 MHZ REFERENCE"
+		(exclude_from_sim no)
+		(at 93.98 77.47 0)
+		(effects
+			(font
+				(face "Anton")
+				(size 5.08 5.08)
+				(thickness 0.254)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "76bf16f2-a346-4875-b507-f2e7afbc1a06")
+	)
 	(text "MAX2871 NOTES (DS Rev 4)\n- One 1u 10V X5R 0402 on every supply pin (C607-C609, C611-C613) and NOISE_FILT/BIAS_FILT/REG (C614-C616). No branch caps (DS p.29 star).\n  Place each 1u directly at its pin, own GND via at or in the pad. Check the part's DC-bias curve at 3.3V; no Y5V.\n- C610: 2.2 pF GJM1555C1H2R2BB01D on VCC_RF (series-resonant ~5.8 GHz), closest to pin 16.\n- C618-C621 DC blocks: 2.2 pF GJM (series-resonant ~5.8 GHz). R605-R607 47R series: place at the ESP32 end.\n- R608/R609 100k hold CE/RFOUT_EN low at boot.\n- Loop filter C622/R616/C623/R617/C624 = MAX2871 DS Rev 4 TOC table \"6.0 GHz closed-loop\n  phase noise\" config: fREF 50 MHz, fPFD 25 MHz, ~40 kHz BW, CP[3:0]=1111 (5.12 mA w/ RSET 5k1),\n  integer N=240. Ours: N=232 @ fPFD 25 MHz. Confirm Kvco @ 5.8 GHz in ADIsimPLL. All loop-filter caps C0G.\n- Firmware: program all regs twice at power-up (>=20 ms gap, order 5..0), RFA_EN/RFB_EN = 0 until second\n  pass; set MTLD=1 (reg4 b10) and MUTEDEL=1 (reg3 b17) so outputs mute when unlocked. PDP=1.\n- VCC_VCO on dedicated branch +3V3_SYN_VCO (R618). Pull-up node HF caps C626/C627: 2.2 pF GJM.\n- R612 (50R term) or J602 (SMA monitor): populate one. J601/J602: Molex 73251-1153 edge-launch SMA.\n- Bead-free star: R601-R603 0R 0603 branch links (fallback filter footprints). R604 10R + C604 10u = TCXO RC, fc ~1.6 kHz. C605 100n at Y601 pin 4.\n- +3V3_SYN from dedicated low-noise LDO (TBD); LC/pi filter at LDO input if fed from a switcher. REF_50M from Y601 (Jauch JT32CT 50 MHz HCMOS).\n- Firmware: R = 2 (fPFD 25 MHz) keeps the loop filter, CP and N = 232 unchanged (matches the DS TOC config, fREF 50 MHz).\n- R611/R613: 49R9 fitted; the shared 0402 pads take the alt RF choke 6.8 nH Murata LQW15AN6N8G80D (lib 6n8H_RF)\n  for more RFOUTA power (~300 ohm at 5.8 GHz, inductive to ~7.5 GHz, SimSurfing check by Carter).\n- GND pins 8,9,11,18,21,27,31: own via each, not to EP. EP: >=9-via array."
 		(exclude_from_sim no)
 		(at 96.52 222.25 0)
@@ -6415,6 +6438,17 @@
 			(justify left bottom)
 		)
 		(uuid "864d77fa-e1e3-53c1-9e2e-ca8181f3ccd0")
+	)
+	(text "Y601: Jauch JT32CT 50 MHz,\n+/-2.5 ppm HCMOS. E/D has a weak\ninternal pull-up, so R620 10k\nto +3V3_SYN_REF (DS note).\n\nRef out, all DNP: BUF601, C628,\nR621, J603. 74LVC1G34 on +3V3_D\nkeeps edge current off the TCXO\nrail; Ioff = high-Z unpowered.\nR621 120R into 50 ohm: ~0.9 V p-p,\n~18 mA (<= 24 mA IOH, SCES519O)."
+		(exclude_from_sim no)
+		(at 210.82 27.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "90120893-13bd-47f5-b226-71cdd01733c1")
 	)
 	(text "MAX2871 SYNTHESIZER"
 		(exclude_from_sim no)
@@ -6545,6 +6579,12 @@
 		(uuid "51c0ca54-e9df-56df-83ba-b8cba90886ba")
 	)
 	(junction
+		(at 104.14 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "520f2e2d-f1be-4580-87f9-59c27340cfb7")
+	)
+	(junction
 		(at 215.9 205.74)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6653,6 +6693,12 @@
 		(uuid "c18f92f6-fcc3-583a-b79d-9915d65d3edb")
 	)
 	(junction
+		(at 160.02 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c3679518-675d-45fa-825f-af76ead62f09")
+	)
+	(junction
 		(at 33.02 232.41)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6680,7 +6726,10 @@
 		(at 134.62 135.89)
 		(uuid "07263efc-d046-5a69-be14-f9b27158d0ca")
 	)
-
+	(no_connect
+		(at 162.56 60.96)
+		(uuid "c5ba820d-a367-4760-b375-aa174d75b6ec")
+	)
 	(wire
 		(pts
 			(xy 172.72 181.61) (xy 172.72 184.15)
@@ -6821,7 +6870,6 @@
 		)
 		(uuid "216ed412-000e-5d39-af3f-a2dd6e923d10")
 	)
-
 	(wire
 		(pts
 			(xy 33.02 201.93) (xy 48.26 201.93)
@@ -7054,6 +7102,16 @@
 	)
 	(wire
 		(pts
+			(xy 104.14 38.1) (xy 116.84 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63be4253-3608-407f-ae2c-62826760072c")
+	)
+	(wire
+		(pts
 			(xy 127 161.29) (xy 134.62 161.29)
 		)
 		(stroke
@@ -7144,6 +7202,16 @@
 	)
 	(wire
 		(pts
+			(xy 104.14 45.72) (xy 104.14 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7827c417-ca2c-455f-b191-ac8d28152f6f")
+	)
+	(wire
+		(pts
 			(xy 33.02 58.42) (xy 36.83 58.42)
 		)
 		(stroke
@@ -7191,6 +7259,26 @@
 			(type default)
 		)
 		(uuid "83811420-27e5-5364-90ca-584226388e9f")
+	)
+	(wire
+		(pts
+			(xy 189.23 50.8) (xy 198.12 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83a13a8a-7ec6-4f01-b275-6fe454213a03")
+	)
+	(wire
+		(pts
+			(xy 104.14 50.8) (xy 111.76 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83d29ba7-4480-4b86-ab41-c07ef86e7428")
 	)
 	(wire
 		(pts
@@ -7364,6 +7452,16 @@
 	)
 	(wire
 		(pts
+			(xy 177.8 50.8) (xy 181.61 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1b67bdf-bdf5-43a3-afd8-d5c24b244c87")
+	)
+	(wire
+		(pts
 			(xy 127 161.29) (xy 127 165.1)
 		)
 		(stroke
@@ -7464,6 +7562,16 @@
 	)
 	(wire
 		(pts
+			(xy 160.02 40.64) (xy 160.02 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bca8d3d0-340e-4b8f-90ea-57af562e3306")
+	)
+	(wire
+		(pts
 			(xy 215.9 152.4) (xy 224.79 152.4)
 		)
 		(stroke
@@ -7531,6 +7639,16 @@
 			(type default)
 		)
 		(uuid "c75b7bc7-ccaf-5ed3-8040-89718d33f315")
+	)
+	(wire
+		(pts
+			(xy 116.84 38.1) (xy 116.84 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c79331fe-c2a7-4130-b3f6-b7bf38a3c625")
 	)
 	(wire
 		(pts
@@ -7604,6 +7722,16 @@
 	)
 	(wire
 		(pts
+			(xy 124.46 50.8) (xy 149.86 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da19a995-9502-4742-9a4a-e6babd564991")
+	)
+	(wire
+		(pts
 			(xy 33.02 76.2) (xy 33.02 93.98)
 		)
 		(stroke
@@ -7631,6 +7759,16 @@
 			(type default)
 		)
 		(uuid "e8c67dac-dd16-576f-8df2-781a29d26fe9")
+	)
+	(wire
+		(pts
+			(xy 160.02 35.56) (xy 167.64 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea7fe943-dd5a-4591-9366-073cdc0de5bd")
 	)
 	(wire
 		(pts
@@ -7762,6 +7900,16 @@
 		)
 		(uuid "08d262f7-ed39-51ed-b137-deda78994870")
 	)
+	(label "REFOUT_BUF"
+		(at 177.8 50.8 0)
+		(effects
+			(font
+				(size 0.635 0.635)
+			)
+			(justify left bottom)
+		)
+		(uuid "11cf9e22-b0c0-48f1-982f-69fea0e6ebec")
+	)
 	(label "REF_IN"
 		(at 130.81 151.13 0)
 		(effects
@@ -7822,6 +7970,16 @@
 		)
 		(uuid "54e3025b-ecd6-5d76-b06c-25ea21199037")
 	)
+	(label "REF_50M"
+		(at 132.08 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5aedb795-6860-4d68-8353-fa8c62e9353b")
+	)
 	(label "RFOUTB_N"
 		(at 207.01 187.96 0)
 		(effects
@@ -7862,6 +8020,26 @@
 		)
 		(uuid "85537c51-b710-5891-99c7-de4f7f4c90c0")
 	)
+	(label "REFOUT"
+		(at 190.5 50.8 0)
+		(effects
+			(font
+				(size 0.635 0.635)
+			)
+			(justify left bottom)
+		)
+		(uuid "89e361f4-6a5a-4429-8915-ba57d91d384d")
+	)
+	(label "REF_EN"
+		(at 106.68 50.8 0)
+		(effects
+			(font
+				(size 0.635 0.635)
+			)
+			(justify left bottom)
+		)
+		(uuid "8d809f9c-83a8-49bb-a54d-3858ba9fd7ad")
+	)
 	(label "RFOUTA_P"
 		(at 207.01 170.18 0)
 		(effects
@@ -7892,7 +8070,6 @@
 		)
 		(uuid "9505c01c-484e-5569-b6ab-09fcc5ee7669")
 	)
-
 	(label "SYN_SCK_R"
 		(at 134.62 128.27 180)
 		(effects
@@ -8184,6 +8361,148 @@
 			(project "Frontend"
 				(path "/b0666bf5-aed6-40cf-96a3-97fbd780bef0/6d1c5a0e-3f7b-4c2a-9a51-5b0f2e8c6006"
 					(reference "#PWR44")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "cwradar:JT32CT_50M")
+		(at 116.84 50.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "026edf19-5cad-4e0e-bcb7-6e72023b88d8")
+		(property "Reference" "Y601"
+			(at 119.38 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "50MHz"
+			(at 119.38 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm"
+			(at 128.27 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.jauch.com/downloadfile/JT32CT"
+			(at 114.3 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "50 MHz TCXO, +/-2.5 ppm, 3.3 V HCMOS, 3.2x2.5 mm (pin 1 E/D, 2 GND, 3 OUT, 4 VDD)"
+			(at 116.84 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Jauch Quartz"
+			(at 116.84 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfg Part #" "O 50,0-JT32CT-A-K-3,3-LF"
+			(at 116.84 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/jauch-quartz/O-50-0-JT32CT-A-K-3-3-LF/16686110"
+			(at 116.84 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor Link 2" ""
+			(at 116.84 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 116.84 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9582d814-4c8b-4147-a9ae-6520cbafe4d9")
+		)
+		(pin "2"
+			(uuid "d262c451-ad0f-40a5-a5d6-c7235192d6a0")
+		)
+		(pin "3"
+			(uuid "bbf4c463-02b8-4be4-9f2b-85549735c3e2")
+		)
+		(pin "4"
+			(uuid "f960428e-31d3-45fc-89cd-83737900ec9d")
+		)
+		(instances
+			(project "Frontend"
+				(path "/b0666bf5-aed6-40cf-96a3-97fbd780bef0/6d1c5a0e-3f7b-4c2a-9a51-5b0f2e8c6006"
+					(reference "Y601")
 					(unit 1)
 				)
 			)
@@ -10437,6 +10756,83 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 167.64 43.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2dd42d94-fc04-41ff-9b1d-6dd4843915c6")
+		(property "Reference" "#PWR643"
+			(at 167.64 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 167.64 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 167.64 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 167.64 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 167.64 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "af7dd26a-b6a2-4e13-8e21-726e063fa578")
+		)
+		(instances
+			(project "Frontend"
+				(path "/b0666bf5-aed6-40cf-96a3-97fbd780bef0/6d1c5a0e-3f7b-4c2a-9a51-5b0f2e8c6006"
+					(reference "#PWR643")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 40.64 195.58 0)
 		(unit 1)
 		(body_style 1)
@@ -12448,6 +12844,83 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 160.02 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5e4edd8a-4fe7-4a5d-ab0c-0bd9d7984600")
+		(property "Reference" "#PWR644"
+			(at 160.02 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 160.02 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 160.02 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.02 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 160.02 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ec00aca4-3db6-493c-9acd-5766736ab396")
+		)
+		(instances
+			(project "Frontend"
+				(path "/b0666bf5-aed6-40cf-96a3-97fbd780bef0/6d1c5a0e-3f7b-4c2a-9a51-5b0f2e8c6006"
+					(reference "#PWR644")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 116.84 172.72 0)
 		(unit 1)
 		(body_style 1)
@@ -13469,6 +13942,142 @@
 		)
 	)
 	(symbol
+		(lib_id "cwradar:10k")
+		(at 104.14 41.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7e1a124d-1131-4052-b5ab-68a9186f347a")
+		(property "Reference" "R620"
+			(at 101.6 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 101.6 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 102.362 41.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
+			(at 104.14 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10. kOhm ±1% 0402 thick film"
+			(at 104.14 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 104.14 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfg Part #" "RC0402FR-0710KL"
+			(at 104.14 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/RC0402FR-0710KL/726523"
+			(at 104.14 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor Link 2" ""
+			(at 104.14 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 104.14 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "35d1f7b2-a877-4cce-a47e-f8baddcaeec4")
+		)
+		(pin "2"
+			(uuid "0d7778b9-37dd-421b-a356-495ebcb0349b")
+		)
+		(instances
+			(project "Frontend"
+				(path "/b0666bf5-aed6-40cf-96a3-97fbd780bef0/6d1c5a0e-3f7b-4c2a-9a51-5b0f2e8c6006"
+					(reference "R620")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "cwradar:10")
 		(at 40.64 111.76 90)
 		(unit 1)
@@ -14240,6 +14849,83 @@
 		)
 	)
 	(symbol
+		(lib_id "cwradar:+3V3_SYN_REF")
+		(at 104.14 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9584d18a-442b-4319-8e35-d1c856737b11")
+		(property "Reference" "#PWR640"
+			(at 104.14 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3_SYN_REF"
+			(at 104.14 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 104.14 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3_SYN_REF\""
+			(at 104.14 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ebea0e84-ed4c-4d2c-93a3-a779181affca")
+		)
+		(instances
+			(project "Frontend"
+				(path "/b0666bf5-aed6-40cf-96a3-97fbd780bef0/6d1c5a0e-3f7b-4c2a-9a51-5b0f2e8c6006"
+					(reference "#PWR640")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 106.68 172.72 0)
 		(unit 1)
@@ -14452,7 +15138,6 @@
 			)
 		)
 	)
-
 	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 17.78 35.56 0)
@@ -15338,9 +16023,17 @@
 				)
 			)
 		)
-    (property "Alt Part" "RF choke alt: 6.8 nH Murata LQW15AN6N8G80D (cwradar:6n8H_RF), same 0402 pads" (at 215.9 148.59 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "Alt Part" "RF choke alt: 6.8 nH Murata LQW15AN6N8G80D (cwradar:6n8H_RF), same 0402 pads"
+			(at 215.9 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "443630b2-f0ff-5971-b00f-3e36393e77d6")
 		)
@@ -15852,6 +16545,120 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_Coaxial")
+		(at 203.2 50.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "b2c93c25-52b3-4346-be7f-ffbcb505430a")
+		(property "Reference" "J603"
+			(at 205.74 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "REF SMA"
+			(at 205.74 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_Coaxial:SMA_Molex_73251-1153_EdgeMount_Horizontal"
+			(at 203.2 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/732511153?display=pdf"
+			(at 203.2 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "SMA jack, edge mount, 1.6 mm PCB"
+			(at 203.2 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Molex"
+			(at 203.2 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfg Part #" "0732511153"
+			(at 203.2 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/molex/0732511153/11305709"
+			(at 203.2 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "376b90fb-96e5-4838-b82a-be981a9ea7b0")
+		)
+		(pin "2"
+			(uuid "4bcca70e-56e2-419d-ba6f-54a4dd1d4ecf")
+		)
+		(instances
+			(project "Frontend"
+				(path "/b0666bf5-aed6-40cf-96a3-97fbd780bef0/6d1c5a0e-3f7b-4c2a-9a51-5b0f2e8c6006"
+					(reference "J603")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "cwradar:2p2")
 		(at 228.6 96.52 0)
 		(unit 1)
@@ -15982,6 +16789,83 @@
 			(project "Frontend"
 				(path "/b0666bf5-aed6-40cf-96a3-97fbd780bef0/6d1c5a0e-3f7b-4c2a-9a51-5b0f2e8c6006"
 					(reference "C610")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 203.2 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b5ad7ca0-9882-4510-9b4b-ef6a5d023ff0")
+		(property "Reference" "#PWR645"
+			(at 203.2 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 203.2 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 203.2 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 203.2 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 203.2 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b715c385-6dd5-4737-8e55-ce40d6587399")
+		)
+		(instances
+			(project "Frontend"
+				(path "/b0666bf5-aed6-40cf-96a3-97fbd780bef0/6d1c5a0e-3f7b-4c2a-9a51-5b0f2e8c6006"
+					(reference "#PWR645")
 					(unit 1)
 				)
 			)
@@ -16262,9 +17146,17 @@
 				)
 			)
 		)
-    (property "Alt Part" "RF choke alt: 6.8 nH Murata LQW15AN6N8G80D (cwradar:6n8H_RF), same 0402 pads" (at 215.9 166.37 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "Alt Part" "RF choke alt: 6.8 nH Murata LQW15AN6N8G80D (cwradar:6n8H_RF), same 0402 pads"
+			(at 215.9 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9b7144e7-7d3b-528d-8dd0-07f42bdbe0a3")
 		)
@@ -16275,6 +17167,217 @@
 			(project "Frontend"
 				(path "/b0666bf5-aed6-40cf-96a3-97fbd780bef0/6d1c5a0e-3f7b-4c2a-9a51-5b0f2e8c6006"
 					(reference "R613")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 116.84 58.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ba63dc55-7ab8-4263-82cb-fa72d6609a59")
+		(property "Reference" "#PWR641"
+			(at 116.84 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 116.84 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 116.84 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 116.84 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "666f4844-ffd5-4b34-b256-a9fbf34d6251")
+		)
+		(instances
+			(project "Frontend"
+				(path "/b0666bf5-aed6-40cf-96a3-97fbd780bef0/6d1c5a0e-3f7b-4c2a-9a51-5b0f2e8c6006"
+					(reference "#PWR641")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "cwradar:120")
+		(at 185.42 50.8 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "bbf3cb30-b744-4936-a790-79d6edf570ac")
+		(property "Reference" "R621"
+			(at 185.42 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "120"
+			(at 185.42 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 185.42 52.578 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
+			(at 185.42 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "120 Ohm ±1% 0402 thick film"
+			(at 185.42 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 185.42 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfg Part #" "RC0402FR-07120RL"
+			(at 185.42 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/RC0402FR-07120RL/726535"
+			(at 185.42 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor Link 2" ""
+			(at 185.42 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 185.42 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dc00c139-dfe9-42b8-b559-3cfb33a3b94e")
+		)
+		(pin "2"
+			(uuid "3b61d787-8c33-4197-a35b-72c24cc33507")
+		)
+		(instances
+			(project "Frontend"
+				(path "/b0666bf5-aed6-40cf-96a3-97fbd780bef0/6d1c5a0e-3f7b-4c2a-9a51-5b0f2e8c6006"
+					(reference "R621")
 					(unit 1)
 				)
 			)
@@ -16548,7 +17651,6 @@
 			)
 		)
 	)
-
 	(symbol
 		(lib_id "cwradar:1u")
 		(at 256.54 96.52 0)
@@ -17110,6 +18212,142 @@
 		)
 	)
 	(symbol
+		(lib_id "cwradar:100n")
+		(at 167.64 39.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "d34081ae-b377-4f5a-a8e8-81a6e7b2c29d")
+		(property "Reference" "C628"
+			(at 170.18 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 170.18 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 168.605 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 167.64 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0.1 µF ±10% 50V X7R"
+			(at 167.64 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro Mechanics"
+			(at 167.64 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfg Part #" "CL05B104KB54PNC"
+			(at 167.64 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL05B104KB54PNC/11487801?s=N4IgTCBcDaIMIBkAMBWAQgRiQFgNJpWwAUA5OEAXQF8g"
+			(at 167.64 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor Link 2" "https://www.mouser.com/en/ProductDetail/Samsung-Electro-Mechanics/CL05B104KB54PNC?qs=xZ%2FP%252Ba9zWqYhRkE4Ondb4Q%3D%3D"
+			(at 167.64 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 167.64 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bf13820c-7db2-48ba-945f-e1d461772b16")
+		)
+		(pin "2"
+			(uuid "892a529f-70ab-41ff-bb8d-9e9804652bf2")
+		)
+		(instances
+			(project "Frontend"
+				(path "/b0666bf5-aed6-40cf-96a3-97fbd780bef0/6d1c5a0e-3f7b-4c2a-9a51-5b0f2e8c6006"
+					(reference "C628")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "cwradar:10u")
 		(at 50.8 115.57 0)
 		(unit 1)
@@ -17631,6 +18869,83 @@
 		)
 	)
 	(symbol
+		(lib_id "cwradar:+3V3_D")
+		(at 160.02 35.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e87cd940-695a-4216-a117-8793e38142a6")
+		(property "Reference" "#PWR642"
+			(at 160.02 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3_D"
+			(at 160.02 31.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 160.02 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.02 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3_D\""
+			(at 160.02 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b185c98e-163c-40b7-b077-b660561dc837")
+		)
+		(instances
+			(project "Frontend"
+				(path "/b0666bf5-aed6-40cf-96a3-97fbd780bef0/6d1c5a0e-3f7b-4c2a-9a51-5b0f2e8c6006"
+					(reference "#PWR642")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 40.64 181.61 0)
 		(unit 1)
@@ -17862,6 +19177,151 @@
 		)
 	)
 	(symbol
+		(lib_id "cwradar:SN74LVC1G34DBVR")
+		(at 165.1 50.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "fc71ef86-adb7-463c-b281-30829ac71e76")
+		(property "Reference" "BUF601"
+			(at 167.64 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "74LVC1G34"
+			(at 167.64 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 165.1 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g34.pdf"
+			(at 165.1 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Single buffer, non-inverting, 1.65-5.5 V, 24 mA, SOT-23-5"
+			(at 165.1 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 165.1 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfg Part #" "SN74LVC1G34DBVR"
+			(at 165.1 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC1G34DBVR/738115"
+			(at 165.1 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor Link 2" ""
+			(at 165.1 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 165.1 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f8464e3e-d7e6-46b6-a668-2b69c7d3aa57")
+		)
+		(pin "2"
+			(uuid "acd61013-02cb-4898-97e0-d0276798d63d")
+		)
+		(pin "3"
+			(uuid "dea89057-8dc5-438a-b6fc-c63e594156e4")
+		)
+		(pin "4"
+			(uuid "438229b7-ae9a-4c17-a008-7456d9b6bf3f")
+		)
+		(pin "5"
+			(uuid "53c536b2-cc74-41f3-8918-b81e103ab60f")
+		)
+		(instances
+			(project "Frontend"
+				(path "/b0666bf5-aed6-40cf-96a3-97fbd780bef0/6d1c5a0e-3f7b-4c2a-9a51-5b0f2e8c6006"
+					(reference "BUF601")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "cwradar:820p")
 		(at 66.04 236.22 0)
 		(unit 1)
@@ -18074,1281 +19534,7 @@
 			)
 		)
 	)
-	  (symbol (lib_id "cwradar:JT32CT_50M") (at 116.84 50.8 0) (unit 1)
-    (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
-    (uuid "026edf19-5cad-4e0e-bcb7-6e72023b88d8")
-    (property "Reference" "Y601"
-      (at 119.38 41.91 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-    				(font
-    					(size 1.27 1.27)
-    				) (justify left)
-    			)
-    )
-    (property "Value" "50MHz"
-      (at 119.38 44.45 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-    				(font
-    					(size 1.27 1.27)
-    				) (justify left)
-    			)
-    )
-    (property "Footprint" "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm"
-      (at 128.27 41.91 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    )
-    (property "Datasheet" "https://www.jauch.com/downloadfile/JT32CT"
-      (at 114.3 50.8 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    )
-		(property "Manufacturer" "Jauch Quartz"
-			(at 116.84 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mfg Part #" "O 50,0-JT32CT-A-K-3,3-LF"
-			(at 116.84 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/jauch-quartz/O-50-0-JT32CT-A-K-3-3-LF/16686110"
-			(at 116.84 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor Link 2" ""
-			(at 116.84 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" ""
-			(at 116.84 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-    (property "Description" "50 MHz TCXO, +/-2.5 ppm, 3.3 V HCMOS, 3.2x2.5 mm (pin 1 E/D, 2 GND, 3 OUT, 4 VDD)"
-      (at 116.84 50.8 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    )
-    (pin "1" (uuid "9582d814-4c8b-4147-a9ae-6520cbafe4d9"))
-    (pin "2" (uuid "d262c451-ad0f-40a5-a5d6-c7235192d6a0"))
-    (pin "3" (uuid "bbf4c463-02b8-4be4-9f2b-85549735c3e2"))
-    (pin "4" (uuid "f960428e-31d3-45fc-89cd-83737900ec9d"))
-    (instances
-      (project "Frontend"
-        (path "/b0666bf5-aed6-40cf-96a3-97fbd780bef0/6d1c5a0e-3f7b-4c2a-9a51-5b0f2e8c6006"
-          (reference "Y601")
-          (unit 1)
-        )
-      )
-    )
-  )
-    (symbol (lib_id "cwradar:+3V3_SYN_REF") (at 104.14 38.1 0) (unit 1)
-    (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
-    (uuid "9584d18a-442b-4319-8e35-d1c856737b11")
-    (property "Reference" "#PWR640" (hide yes)
-      (at 104.14 31.75 0)
-     
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-    )
-    (property "Value" "+3V3_SYN_REF"
-      (at 104.14 34.29 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-    )
-    (property "Footprint" ""
-      (at 104.14 38.1 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-    )
-    (property "Datasheet" ""
-      (at 104.14 38.1 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-    )
-    (property "Description" "Power symbol creates a global label with name \"+3V3_SYN_REF\""
-      (at 104.14 38.1 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-    )
-    (pin "1" (uuid "ebea0e84-ed4c-4d2c-93a3-a779181affca"))
-    (instances
-      (project "Frontend"
-        (path "/b0666bf5-aed6-40cf-96a3-97fbd780bef0/6d1c5a0e-3f7b-4c2a-9a51-5b0f2e8c6006"
-          (reference "#PWR640")
-          (unit 1)
-        )
-      )
-    )
-  )
-    (symbol (lib_id "cwradar:10k") (at 104.14 41.91 0) (unit 1)
-    (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
-    (uuid "7e1a124d-1131-4052-b5ab-68a9186f347a")
-    (property "Reference" "R620"
-      (at 101.6 40.64 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-    				(font
-    					(size 1.27 1.27)
-    				) (justify right)
-    			)
-    )
-    (property "Value" "10k"
-      (at 101.6 43.18 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-    				(font
-    					(size 1.27 1.27)
-    				) (justify right)
-    			)
-    )
-    (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-      (at 102.362 41.91 90)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    )
-    (property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-      (at 104.14 41.91 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    )
-    (property "Description" "10. kOhm ±1% 0402 thick film"
-      (at 104.14 41.91 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    )
-		(property "Manufacturer" "YAGEO"
-			(at 104.14 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mfg Part #" "RC0402FR-0710KL"
-			(at 104.14 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/RC0402FR-0710KL/726523"
-			(at 104.14 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor Link 2" ""
-			(at 104.14 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" ""
-			(at 104.14 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-    (pin "1" (uuid "35d1f7b2-a877-4cce-a47e-f8baddcaeec4"))
-    (pin "2" (uuid "0d7778b9-37dd-421b-a356-495ebcb0349b"))
-    (instances
-      (project "Frontend"
-        (path "/b0666bf5-aed6-40cf-96a3-97fbd780bef0/6d1c5a0e-3f7b-4c2a-9a51-5b0f2e8c6006"
-          (reference "R620")
-          (unit 1)
-        )
-      )
-    )
-  )
-    (symbol (lib_id "power:GND") (at 116.84 58.42 0) (unit 1)
-    (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
-    (uuid "ba63dc55-7ab8-4263-82cb-fa72d6609a59")
-    (property "Reference" "#PWR641" (hide yes)
-      (at 116.84 64.77 0)
-     
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-    )
-    (property "Value" "GND"
-      (at 116.84 62.23 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-    )
-    (property "Footprint" ""
-      (at 116.84 58.42 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-    )
-    (property "Datasheet" ""
-      (at 116.84 58.42 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-    )
-    (property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-      (at 116.84 58.42 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-    )
-    (pin "1" (uuid "666f4844-ffd5-4b34-b256-a9fbf34d6251"))
-    (instances
-      (project "Frontend"
-        (path "/b0666bf5-aed6-40cf-96a3-97fbd780bef0/6d1c5a0e-3f7b-4c2a-9a51-5b0f2e8c6006"
-          (reference "#PWR641")
-          (unit 1)
-        )
-      )
-    )
-  )
-    (symbol (lib_id "cwradar:SN74LVC1G34DBVR") (at 165.1 50.8 0) (unit 1)
-    (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp yes)
-    (uuid "fc71ef86-adb7-463c-b281-30829ac71e76")
-    (property "Reference" "BUF601"
-      (at 167.64 58.42 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-    				(font
-    					(size 1.27 1.27)
-    				) (justify left)
-    			)
-    )
-    (property "Value" "74LVC1G34"
-      (at 167.64 60.96 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-    				(font
-    					(size 1.27 1.27)
-    				) (justify left)
-    			)
-    )
-    (property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-      (at 165.1 50.8 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    )
-    (property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g34.pdf"
-      (at 165.1 50.8 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    )
-    (property "Description" "Single buffer, non-inverting, 1.65-5.5 V, 24 mA, SOT-23-5"
-      (at 165.1 50.8 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    )
-		(property "Manufacturer" "Texas Instruments"
-			(at 165.1 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mfg Part #" "SN74LVC1G34DBVR"
-			(at 165.1 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC1G34DBVR/738115"
-			(at 165.1 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor Link 2" ""
-			(at 165.1 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" ""
-			(at 165.1 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-    (pin "1" (uuid "f8464e3e-d7e6-46b6-a668-2b69c7d3aa57"))
-    (pin "2" (uuid "acd61013-02cb-4898-97e0-d0276798d63d"))
-    (pin "3" (uuid "dea89057-8dc5-438a-b6fc-c63e594156e4"))
-    (pin "4" (uuid "438229b7-ae9a-4c17-a008-7456d9b6bf3f"))
-    (pin "5" (uuid "53c536b2-cc74-41f3-8918-b81e103ab60f"))
-    (instances
-      (project "Frontend"
-        (path "/b0666bf5-aed6-40cf-96a3-97fbd780bef0/6d1c5a0e-3f7b-4c2a-9a51-5b0f2e8c6006"
-          (reference "BUF601")
-          (unit 1)
-        )
-      )
-    )
-  )
-    (symbol (lib_id "cwradar:+3V3_D") (at 160.02 35.56 0) (unit 1)
-    (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
-    (uuid "e87cd940-695a-4216-a117-8793e38142a6")
-    (property "Reference" "#PWR642" (hide yes)
-      (at 160.02 29.21 0)
-     
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    )
-    (property "Value" "+3V3_D"
-      (at 160.02 31.75 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    )
-    (property "Footprint" ""
-      (at 160.02 35.56 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    )
-    (property "Datasheet" ""
-      (at 160.02 35.56 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    )
-    (property "Description" "Power symbol creates a global label with name \"+3V3_D\""
-      (at 160.02 35.56 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-    				(font
-    					(size 1.27 1.27)
-    				)
-    			)
-    )
-    (pin "1" (uuid "b185c98e-163c-40b7-b077-b660561dc837"))
-    (instances
-      (project "Frontend"
-        (path "/b0666bf5-aed6-40cf-96a3-97fbd780bef0/6d1c5a0e-3f7b-4c2a-9a51-5b0f2e8c6006"
-          (reference "#PWR642")
-          (unit 1)
-        )
-      )
-    )
-  )
-    (symbol (lib_id "cwradar:100n") (at 167.64 39.37 0) (unit 1)
-    (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp yes)
-    (uuid "d34081ae-b377-4f5a-a8e8-81a6e7b2c29d")
-    (property "Reference" "C628"
-      (at 170.18 38.1 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					) (justify left)
-				)
-    )
-    (property "Value" "100n"
-      (at 170.18 40.64 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					) (justify left)
-				)
-    )
-    (property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-      (at 168.605 35.56 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-    )
-    (property "Datasheet" ""
-      (at 167.64 39.37 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-    )
-    (property "Description" "0.1 µF ±10% 50V X7R"
-      (at 167.64 39.37 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-    )
-		(property "Manufacturer" "Samsung Electro Mechanics"
-			(at 167.64 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mfg Part #" "CL05B104KB54PNC"
-			(at 167.64 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL05B104KB54PNC/11487801?s=N4IgTCBcDaIMIBkAMBWAQgRiQFgNJpWwAUA5OEAXQF8g"
-			(at 167.64 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor Link 2" "https://www.mouser.com/en/ProductDetail/Samsung-Electro-Mechanics/CL05B104KB54PNC?qs=xZ%2FP%252Ba9zWqYhRkE4Ondb4Q%3D%3D"
-			(at 167.64 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C307331"
-			(at 167.64 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-    (pin "1" (uuid "bf13820c-7db2-48ba-945f-e1d461772b16"))
-    (pin "2" (uuid "892a529f-70ab-41ff-bb8d-9e9804652bf2"))
-    (instances
-      (project "Frontend"
-        (path "/b0666bf5-aed6-40cf-96a3-97fbd780bef0/6d1c5a0e-3f7b-4c2a-9a51-5b0f2e8c6006"
-          (reference "C628")
-          (unit 1)
-        )
-      )
-    )
-  )
-    (symbol (lib_id "power:GND") (at 167.64 43.18 0) (unit 1)
-    (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
-    (uuid "2dd42d94-fc04-41ff-9b1d-6dd4843915c6")
-    (property "Reference" "#PWR643" (hide yes)
-      (at 167.64 49.53 0)
-     
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-    )
-    (property "Value" "GND"
-      (at 167.64 46.99 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-    )
-    (property "Footprint" ""
-      (at 167.64 43.18 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-    )
-    (property "Datasheet" ""
-      (at 167.64 43.18 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-    )
-    (property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-      (at 167.64 43.18 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-    )
-    (pin "1" (uuid "af7dd26a-b6a2-4e13-8e21-726e063fa578"))
-    (instances
-      (project "Frontend"
-        (path "/b0666bf5-aed6-40cf-96a3-97fbd780bef0/6d1c5a0e-3f7b-4c2a-9a51-5b0f2e8c6006"
-          (reference "#PWR643")
-          (unit 1)
-        )
-      )
-    )
-  )
-    (symbol (lib_id "power:GND") (at 160.02 60.96 0) (unit 1)
-    (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
-    (uuid "5e4edd8a-4fe7-4a5d-ab0c-0bd9d7984600")
-    (property "Reference" "#PWR644" (hide yes)
-      (at 160.02 67.31 0)
-     
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-    )
-    (property "Value" "GND"
-      (at 160.02 64.77 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-    )
-    (property "Footprint" ""
-      (at 160.02 60.96 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-    )
-    (property "Datasheet" ""
-      (at 160.02 60.96 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-    )
-    (property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-      (at 160.02 60.96 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-    )
-    (pin "1" (uuid "ec00aca4-3db6-493c-9acd-5766736ab396"))
-    (instances
-      (project "Frontend"
-        (path "/b0666bf5-aed6-40cf-96a3-97fbd780bef0/6d1c5a0e-3f7b-4c2a-9a51-5b0f2e8c6006"
-          (reference "#PWR644")
-          (unit 1)
-        )
-      )
-    )
-  )
-    (symbol (lib_id "cwradar:120") (at 185.42 50.8 90) (unit 1)
-    (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp yes)
-    (uuid "bbf3cb30-b744-4936-a790-79d6edf570ac")
-    (property "Reference" "R621"
-      (at 185.42 48.26 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-    )
-    (property "Value" "120"
-      (at 185.42 53.34 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-    )
-    (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-      (at 185.42 52.578 90)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-    )
-    (property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-      (at 185.42 50.8 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-    )
-    (property "Description" "120 Ohm ±1% 0402 thick film"
-      (at 185.42 50.8 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-    )
-		(property "Manufacturer" "YAGEO"
-			(at 185.42 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mfg Part #" "RC0402FR-07120RL"
-			(at 185.42 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/RC0402FR-07120RL/726535"
-			(at 185.42 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor Link 2" ""
-			(at 185.42 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" ""
-			(at 185.42 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-    (pin "1" (uuid "dc00c139-dfe9-42b8-b559-3cfb33a3b94e"))
-    (pin "2" (uuid "3b61d787-8c33-4197-a35b-72c24cc33507"))
-    (instances
-      (project "Frontend"
-        (path "/b0666bf5-aed6-40cf-96a3-97fbd780bef0/6d1c5a0e-3f7b-4c2a-9a51-5b0f2e8c6006"
-          (reference "R621")
-          (unit 1)
-        )
-      )
-    )
-  )
-    (symbol (lib_id "Connector:Conn_Coaxial") (at 203.2 50.8 0) (unit 1)
-    (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp yes)
-    (uuid "b2c93c25-52b3-4346-be7f-ffbcb505430a")
-    (property "Reference" "J603"
-      (at 205.74 46.99 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					) (justify left)
-				)
-    )
-    (property "Value" "REF SMA"
-      (at 205.74 49.53 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					) (justify left)
-				)
-    )
-    (property "Footprint" "Connector_Coaxial:SMA_Molex_73251-1153_EdgeMount_Horizontal"
-      (at 203.2 50.8 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-    )
-    (property "Datasheet" "https://www.molex.com/en-us/products/part-detail/732511153?display=pdf"
-      (at 203.2 50.8 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					) (hide yes))
-    )
-    (property "Description" "SMA jack, edge mount, 1.6 mm PCB"
-      (at 203.2 50.8 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					) (hide yes))
-    )
-    (property "Manufacturer" "Molex" (at 203.2 50.8 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "Mfg Part #" "0732511153" (at 203.2 50.8 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "Distributor Link 1" "https://www.digikey.com/en/products/detail/molex/0732511153/11305709" (at 203.2 50.8 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (pin "1" (uuid "376b90fb-96e5-4838-b82a-be981a9ea7b0"))
-    (pin "2" (uuid "4bcca70e-56e2-419d-ba6f-54a4dd1d4ecf"))
-    (instances
-      (project "Frontend"
-        (path "/b0666bf5-aed6-40cf-96a3-97fbd780bef0/6d1c5a0e-3f7b-4c2a-9a51-5b0f2e8c6006"
-          (reference "J603")
-          (unit 1)
-        )
-      )
-    )
-  )
-    (symbol (lib_id "power:GND") (at 203.2 55.88 0) (unit 1)
-    (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
-    (uuid "b5ad7ca0-9882-4510-9b4b-ef6a5d023ff0")
-    (property "Reference" "#PWR645" (hide yes)
-      (at 203.2 62.23 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-    )
-    (property "Value" "GND"
-      (at 203.2 59.69 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-    )
-    (property "Footprint" ""
-      (at 203.2 55.88 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-    )
-    (property "Datasheet" ""
-      (at 203.2 55.88 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-    )
-    (property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-      (at 203.2 55.88 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-    )
-    (pin "1" (uuid "b715c385-6dd5-4737-8e55-ce40d6587399"))
-    (instances
-      (project "Frontend"
-        (path "/b0666bf5-aed6-40cf-96a3-97fbd780bef0/6d1c5a0e-3f7b-4c2a-9a51-5b0f2e8c6006"
-          (reference "#PWR645")
-          (unit 1)
-        )
-      )
-    )
-  )
-	(wire
-		(pts
-			(xy 104.14 38.1) (xy 116.84 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "63be4253-3608-407f-ae2c-62826760072c")
-	)
-	(wire
-		(pts
-			(xy 116.84 38.1) (xy 116.84 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c79331fe-c2a7-4130-b3f6-b7bf38a3c625")
-	)
-	(junction
-		(at 104.14 38.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "520f2e2d-f1be-4580-87f9-59c27340cfb7")
-	)
-	(wire
-		(pts
-			(xy 104.14 45.72) (xy 104.14 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7827c417-ca2c-455f-b191-ac8d28152f6f")
-	)
-	(wire
-		(pts
-			(xy 104.14 50.8) (xy 111.76 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "83d29ba7-4480-4b86-ab41-c07ef86e7428")
-	)
-	(label "REF_EN"
-		(at 106.68 50.8 0)
-		(effects
-			(font
-				(size 0.635 0.635)
-			)
-			(justify left bottom)
-		)
-		(uuid "8d809f9c-83a8-49bb-a54d-3858ba9fd7ad")
-	)
-	(wire
-		(pts
-			(xy 124.46 50.8) (xy 149.86 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "da19a995-9502-4742-9a4a-e6babd564991")
-	)
-	(label "REF_50M"
-		(at 132.08 50.8 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5aedb795-6860-4d68-8353-fa8c62e9353b")
-	)
-	(wire
-		(pts
-			(xy 160.02 40.64) (xy 160.02 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bca8d3d0-340e-4b8f-90ea-57af562e3306")
-	)
-	(wire
-		(pts
-			(xy 160.02 35.56) (xy 167.64 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ea7fe943-dd5a-4591-9366-073cdc0de5bd")
-	)
-	(junction
-		(at 160.02 35.56)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c3679518-675d-45fa-825f-af76ead62f09")
-	)
-	(no_connect
-		(at 162.56 60.96)
-		(uuid "c5ba820d-a367-4760-b375-aa174d75b6ec")
-	)
-	(wire
-		(pts
-			(xy 177.8 50.8) (xy 181.61 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b1b67bdf-bdf5-43a3-afd8-d5c24b244c87")
-	)
-	(label "REFOUT_BUF"
-		(at 177.8 50.8 0)
-		(effects
-			(font
-				(size 0.635 0.635)
-			)
-			(justify left bottom)
-		)
-		(uuid "11cf9e22-b0c0-48f1-982f-69fea0e6ebec")
-	)
-	(wire
-		(pts
-			(xy 189.23 50.8) (xy 198.12 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "83a13a8a-7ec6-4f01-b275-6fe454213a03")
-	)
-	(label "REFOUT"
-		(at 190.5 50.8 0)
-		(effects
-			(font
-				(size 0.635 0.635)
-			)
-			(justify left bottom)
-		)
-		(uuid "89e361f4-6a5a-4429-8915-ba57d91d384d")
-	)
-	(rectangle
-		(start 92.71 22.86)
-		(end 254 78.74)
-		(stroke
-			(width 0.254)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "1e2a9c38-c6ec-43da-b920-1a93d9770db2")
-	)
-	(text "50 MHZ REFERENCE"
-		(exclude_from_sim no)
-		(at 93.98 77.47 0)
-		(effects
-			(font
-				(face "Anton")
-				(size 5.08 5.08)
-				(thickness 0.254)
-				(bold yes)
-				(color 0 0 0 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "76bf16f2-a346-4875-b507-f2e7afbc1a06")
-	)
-	(text "Y601: Jauch JT32CT 50 MHz,\n+/-2.5 ppm HCMOS. E/D has a weak\ninternal pull-up, so R620 10k\nto +3V3_SYN_REF (DS note).\n\nRef out, all DNP: BUF601, C628,\nR621, J603. 74LVC1G34 on +3V3_D\nkeeps edge current off the TCXO\nrail; Ioff = high-Z unpowered.\nR621 120R into 50 ohm: ~0.9 V p-p,\n~18 mA (<= 24 mA IOH, SCES519O)."
-		(exclude_from_sim no)
-		(at 210.82 27.94 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "90120893-13bd-47f5-b226-71cdd01733c1")
-	)
-  (sheet_instances
+	(sheet_instances
 		(path "/"
 			(page "1")
 		)

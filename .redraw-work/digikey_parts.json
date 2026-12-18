@@ -705,5 +705,12 @@
   "datasheet": "https://www.ckswitches.com/media/1972/ksc6.pdf",
   "digikey_pn": "108-KSC621JLFSCT-ND",
   "stock_2026_12_08": 61045
+ },
+ "LM73100RPWR": {
+  "manufacturer_dk": "Texas Instruments",
+  "digikey": "https://www.digikey.com/en/products/detail/texas-instruments/LM73100RPWR/13627234",
+  "datasheet": "https://www.ti.com/lit/ds/symlink/lm73100.pdf",
+  "digikey_pn": "296-LM73100RPWRCT-ND",
+  "stock_2026_12_10": 42377
  }
 }

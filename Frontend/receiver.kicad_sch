@@ -2017,6 +2017,17 @@
 					)
 				)
 			)
+			(property "Description" "4.9-5.9GHz 1:1 RF Transformer, Unbalanced to Balanced"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "Manufacturer" "Johanson Technology"
 				(at 0 7.62 0)
 				(show_name no)
@@ -2063,17 +2074,6 @@
 			)
 			(property "LCSC" ""
 				(at 0 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "4.9-5.9GHz 1:1 RF Transformer, Unbalanced to Balanced"
-				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -3405,6 +3405,12 @@
 		(uuid "e857843e-06ab-5b42-9dc0-f81026048222")
 	)
 	(junction
+		(at 180.34 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0ad018db-321b-4e9f-a566-11b18ea36454")
+	)
+	(junction
 		(at 243.84 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3415,6 +3421,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3167ff10-f183-5db0-ad17-2831f62d2e21")
+	)
+	(junction
+		(at 193.04 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3e190f58-7b91-4e3b-a687-b7af9b07c55b")
+	)
+	(junction
+		(at 195.58 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4ab9ddfa-aee5-46a4-8bfd-2f7c7e6e4a5b")
 	)
 	(junction
 		(at 50.8 40.64)
@@ -3453,10 +3471,28 @@
 		(uuid "796cd387-6732-5347-8cbb-77e5cc7c7cd9")
 	)
 	(junction
+		(at 182.88 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "86756e8b-f2b4-4564-bef5-7b0f2b7b67c5")
+	)
+	(junction
 		(at 269.24 132.08)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "928aa291-5eb1-55e9-a921-a62519f35940")
+	)
+	(junction
+		(at 187.96 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9d15bf49-996d-449f-b0dd-5ca1bea29254")
+	)
+	(junction
+		(at 127 119.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a3de60e5-dfbc-4412-8fb6-acd3d7007f06")
 	)
 	(junction
 		(at 269.24 157.48)
@@ -3469,6 +3505,30 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a81585d2-cf7f-57fe-96f3-1638e856a0ea")
+	)
+	(junction
+		(at 190.5 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a8b76fcf-10f6-48f8-8c33-1244d2b15254")
+	)
+	(junction
+		(at 198.12 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ba214270-dd15-4764-967e-b571f064c40f")
+	)
+	(junction
+		(at 200.66 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c3432982-e204-4dbd-8183-b0f212e27269")
+	)
+	(junction
+		(at 185.42 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c972f6c5-7ffa-4259-8d78-30fe97d1d2a0")
 	)
 	(junction
 		(at 276.86 142.24)
@@ -3627,6 +3687,16 @@
 			(type default)
 		)
 		(uuid "3f027036-0ef8-5853-83d1-a00afbf01fe9")
+	)
+	(wire
+		(pts
+			(xy 177.8 165.1) (xy 203.2 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47ecc404-a769-49bb-b0d0-ff0b5232a699")
 	)
 	(wire
 		(pts
@@ -3840,6 +3910,16 @@
 	)
 	(wire
 		(pts
+			(xy 132.08 121.92) (xy 132.08 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ba63aad-6a56-4546-9688-55bbf169c43d")
+	)
+	(wire
+		(pts
 			(xy 134.62 134.62) (xy 153.67 134.62)
 		)
 		(stroke
@@ -3857,6 +3937,16 @@
 			(type default)
 		)
 		(uuid "ae9016fb-9e51-5481-8681-f024f11345ba")
+	)
+	(wire
+		(pts
+			(xy 132.08 119.38) (xy 127 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afe924e3-a46c-4af5-b3b2-4e38c904c442")
 	)
 	(wire
 		(pts
@@ -8087,96 +8177,6 @@
 				)
 			)
 		)
-	)
-	(wire
-		(pts
-			(xy 177.8 165.1) (xy 203.2 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "47ecc404-a769-49bb-b0d0-ff0b5232a699")
-	)
-	(junction
-		(at 180.34 165.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0ad018db-321b-4e9f-a566-11b18ea36454")
-	)
-	(junction
-		(at 182.88 165.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "86756e8b-f2b4-4564-bef5-7b0f2b7b67c5")
-	)
-	(junction
-		(at 185.42 165.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c972f6c5-7ffa-4259-8d78-30fe97d1d2a0")
-	)
-	(junction
-		(at 187.96 165.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9d15bf49-996d-449f-b0dd-5ca1bea29254")
-	)
-	(junction
-		(at 190.5 165.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a8b76fcf-10f6-48f8-8c33-1244d2b15254")
-	)
-	(junction
-		(at 193.04 165.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3e190f58-7b91-4e3b-a687-b7af9b07c55b")
-	)
-	(junction
-		(at 195.58 165.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4ab9ddfa-aee5-46a4-8bfd-2f7c7e6e4a5b")
-	)
-	(junction
-		(at 198.12 165.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ba214270-dd15-4764-967e-b571f064c40f")
-	)
-	(junction
-		(at 200.66 165.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c3432982-e204-4dbd-8183-b0f212e27269")
-	)
-	(wire
-		(pts
-			(xy 132.08 121.92) (xy 132.08 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9ba63aad-6a56-4546-9688-55bbf169c43d")
-	)
-	(wire
-		(pts
-			(xy 132.08 119.38) (xy 127 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "afe924e3-a46c-4af5-b3b2-4e38c904c442")
-	)
-	(junction
-		(at 127 119.38)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a3de60e5-dfbc-4412-8fb6-acd3d7007f06")
 	)
 	(sheet_instances
 		(path "/"

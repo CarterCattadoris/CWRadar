@@ -1,7 +1,7 @@
 Quantity,Manufacturer Part Number,Manufacturer,Customer Reference,Description,DigiKey URL
 1,PCM1808PWR,Texas Instruments,ADC1001,PCM1808,https://www.digikey.com/en/products/detail/texas-instruments/PCM1808PWR/1573355
 2,TPS62933FDRLR,Texas Instruments,"BUCK301,BUCK302",TPS62933F,https://www.digikey.com/en/products/detail/texas-instruments/TPS62933FDRLR/16669312
-6,C0603C105K3RACTU,KEMET,"C201,C334,C807,C816,C907,C916",1u,https://www.digikey.com/en/products/detail/kemet/C0603C105K3RACTU/3317582
+7,C0603C105K3RACTU,KEMET,"C201,C206,C334,C807,C816,C907,C916",1u,https://www.digikey.com/en/products/detail/kemet/C0603C105K3RACTU/3317582
 2,TMK212BBJ106KD-T,Taiyo Yuden,"C301,C307",10u,https://www.digikey.com/en/products/detail/taiyo-yuden/TMK212BBJ106KD-T/7403952
 7,12063D226KAT2A,KYOCERA AVX,"C204,C205,C305,C306,C311,C312,C401",22u,https://www.digikey.com/en/products/detail/kyocera-avx/12063D226KAT2A/6148999
 25,CL05B104KB54PNC,Samsung Electro Mechanics,"C211,C302,C304,C308,C310,C314,C319,C324,C329,C335,C402,C502,C503,C504,C605,C705,C707,C709,C806,C815,C906,C915,C1002,C1004,C1006",100n,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL05B104KB54PNC/11487801?s=N4IgTCBcDaIMIBkAMBWAQgRiQFgNJpWwAUA5OEAXQF8g
@@ -41,7 +41,7 @@ Quantity,Manufacturer Part Number,Manufacturer,Customer Reference,Description,Di
 3,RC0402JR-070RL,YAGEO,"R403,R404,R702",0R,https://www.digikey.com/en/products/detail/yageo/RC0402JR-070RL/726406
 3,RC0402FR-075K1L,YAGEO,"R204,R206,R610",5k1,https://www.digikey.com/en/products/detail/yageo/RC0402FR-075K1L/726624
 9,RC0402FR-0710KL,YAGEO,"R304,R307,R401,R402,R507,R508,R513,R620,R1001",10k,https://www.digikey.com/en/products/detail/yageo/RC0402FR-0710KL/726523
-9,RC0402FR-07100KL,YAGEO,"R317,R410,R608,R609,R619,R801,R802,R901,R902",100k,https://www.digikey.com/en/products/detail/yageo/RC0402FR-07100KL/726526
+10,RC0402FR-07100KL,YAGEO,"R218,R317,R410,R608,R609,R619,R801,R802,R901,R902",100k,https://www.digikey.com/en/products/detail/yageo/RC0402FR-07100KL/726526
 1,ERJ-2RKF1501X,Panasonic,R509,1k5,https://www.digikey.com/en/products/detail/panasonic-industry/ERJ-2RKF1501X/192060
 1,RC0402FR-0751K1L,YAGEO,R302,51k1,https://www.digikey.com/en/products/detail/yageo/RC0402FR-0751K1L/726630
 1,RC0402FR-0760K4L,YAGEO,R303,60k4,https://www.digikey.com/en/products/detail/yageo/RC0402FR-0760K4L/726643
@@ -60,7 +60,7 @@ Quantity,Manufacturer Part Number,Manufacturer,Customer Reference,Description,Di
 1,RC0402FR-07249RL,YAGEO,R617,249,https://www.digikey.com/en/products/detail/yageo/RC0402FR-07249RL/2827604
 5,RC0402FR-071KL,YAGEO,"R512,R803,R804,R903,R904",1k,https://www.digikey.com/en/products/detail/yageo/RC0402FR-071KL/726513
 2,ERA-2AEB5491X,Panasonic,"R805,R905",5k49,https://www.digikey.com/en/products/detail/panasonic-industry/ERA-2AEB5491X/2026120
-5,ERJ-2RKF2263X,Panasonic,"R215,R308,R316,R807,R907",226k,https://www.digikey.com/en/products/detail/panasonic-industry/ERJ-2RKF2263X/192233
+6,ERJ-2RKF2263X,Panasonic,"R215,R217,R308,R316,R807,R907",226k,https://www.digikey.com/en/products/detail/panasonic-industry/ERJ-2RKF2263X/192233
 6,ERA-2AEB103X,Panasonic,"R808,R814,R815,R908,R914,R915",10k,https://www.digikey.com/en/products/detail/panasonic-industry/ERA-2AEB103X/1706029
 2,ERA-2AEB3321X,Panasonic,"R809,R909",3k32,https://www.digikey.com/en/products/detail/panasonic-industry/ERA-2AEB3321X/2026099
 4,RC0402FR-0711K3L,YAGEO,"R812,R813,R912,R913",11k3,https://www.digikey.com/en/products/detail/yageo/RC0402FR-0711K3L/726529
@@ -69,7 +69,7 @@ Quantity,Manufacturer Part Number,Manufacturer,Customer Reference,Description,Di
 1,USB4105-GF-A,GCT,USB201,USB4105-GF-A,https://www.digikey.com/en/products/detail/gct/USB4105-GF-A/11198441
 2,SMF15A-TP,MCC,"D204,D206",SMF15A,https://www.digikey.com/en/products/detail/mcc-micro-commercial-components/SMF15A-TP/5114151
 1,MMBZ15VALT1G,onsemi,D205,MMBZ15VALT1G,https://www.digikey.com/en/products/detail/onsemi/MMBZ15VALT1G/919645
-2,MBR130T1G,onsemi,"D207,D208",MBR130T1G,https://www.digikey.com/en/products/detail/onsemi/MBR130T1G/918582
+1,MBR130T1G,onsemi,D207,MBR130T1G,https://www.digikey.com/en/products/detail/onsemi/MBR130T1G/918582
 1,0466002.NR,Littelfuse,F201,2A,https://www.digikey.com/en/products/detail/littelfuse-inc/0466002-NR/521338
 1,BAV70LT1G,onsemi,D301,BAV70LT1G,https://www.digikey.com/en/products/detail/onsemi/BAV70LT1G/918324
 1,RC0402FR-0744K2L,YAGEO,R309,44k2,https://www.digikey.com/en/products/detail/yageo/RC0402FR-0744K2L/5281023
@@ -77,3 +77,4 @@ Quantity,Manufacturer Part Number,Manufacturer,Customer Reference,Description,Di
 1,"O 50,0-JT32CT-A-K-3,3-LF",Jauch Quartz,Y601,50MHz,https://www.digikey.com/en/products/detail/jauch-quartz/O-50-0-JT32CT-A-K-3-3-LF/16686110
 1,B3B-PH-K-S,JST,J501,PH_3P,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B3B-PH-K-S/926612
 4,KSC621J LFS,C&K,"SW401,SW402,SW501,SW502",KSC621J,https://www.digikey.com/en/products/detail/littelfuse-c-k/KSC621J-LFS/966019
+1,LM73100RPWR,Texas Instruments,OR201,LM73100,https://www.digikey.com/en/products/detail/texas-instruments/LM73100RPWR/13627234

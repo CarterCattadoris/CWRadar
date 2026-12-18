@@ -3369,12 +3369,36 @@
 		(uuid "f39ed23c-f94d-5198-8e9a-a988a15df00b")
 	)
 	(no_connect
+		(at 205.74 134.62)
+		(uuid "07a609b8-4bd3-4298-997c-80aa8bdbe4ac")
+	)
+	(no_connect
 		(at 205.74 124.46)
 		(uuid "0dfb5d39-f2f1-5045-b70c-ad47f4a060c6")
 	)
 	(no_connect
+		(at 205.74 139.7)
+		(uuid "0fd885e7-7851-4252-8442-8ce72c1a78dd")
+	)
+	(no_connect
+		(at 175.26 134.62)
+		(uuid "52f64a8d-c95f-4fdb-add7-11c4b32c3d93")
+	)
+	(no_connect
 		(at 175.26 116.84)
 		(uuid "7affc563-b592-5a94-a1ec-63d2cf37e99c")
+	)
+	(no_connect
+		(at 205.74 147.32)
+		(uuid "83a73234-5f68-4c30-9813-364833f16281")
+	)
+	(no_connect
+		(at 175.26 114.3)
+		(uuid "92d749e0-36c3-4664-8f7f-880d4ee561db")
+	)
+	(no_connect
+		(at 175.26 132.08)
+		(uuid "c5464d11-dc54-4590-a29b-4ae81cb185bc")
 	)
 	(no_connect
 		(at 205.74 127)
@@ -3387,6 +3411,18 @@
 	(no_connect
 		(at 205.74 142.24)
 		(uuid "db0c07c8-afaf-54ea-9405-575bd8e7d501")
+	)
+	(no_connect
+		(at 175.26 129.54)
+		(uuid "e57d6f8c-2d98-45e3-a4be-acfc784a84d5")
+	)
+	(no_connect
+		(at 205.74 137.16)
+		(uuid "e974241b-c35d-4572-9ff4-7edb991135fd")
+	)
+	(no_connect
+		(at 205.74 132.08)
+		(uuid "fe6071dd-8a93-4686-926a-0c9944ed0d6b")
 	)
 	(wire
 		(pts
@@ -5024,7 +5060,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (hide yes))
+				)
+			)
 		)
 		(property "Description" "Tactile switch SPST-NO, sealed IP67, 6.2 x 6.2 mm, 7.7 mm actuator, 170 gf, J-lead SMD"
 			(at 55.88 129.54 0)
@@ -5034,7 +5071,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (hide yes))
+				)
+			)
 		)
 		(property "Manufacturer" "C&K"
 			(at 55.88 129.54 0)
@@ -5044,7 +5082,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (hide yes))
+				)
+			)
 		)
 		(property "Mfg Part #" "KSC621J LFS"
 			(at 55.88 129.54 0)
@@ -5054,7 +5093,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (hide yes))
+				)
+			)
 		)
 		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/littelfuse-c-k/KSC621J-LFS/966019"
 			(at 55.88 129.54 0)
@@ -5064,7 +5104,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (hide yes))
+				)
+			)
 		)
 		(property "Distributor Link 2" ""
 			(at 55.88 129.54 0)
@@ -6857,7 +6898,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (hide yes))
+				)
+			)
 		)
 		(property "Description" "Tactile switch SPST-NO, sealed IP67, 6.2 x 6.2 mm, 7.7 mm actuator, 170 gf, J-lead SMD"
 			(at 55.88 101.6 0)
@@ -6867,7 +6909,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (hide yes))
+				)
+			)
 		)
 		(property "Manufacturer" "C&K"
 			(at 55.88 101.6 0)
@@ -6877,7 +6920,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (hide yes))
+				)
+			)
 		)
 		(property "Mfg Part #" "KSC621J LFS"
 			(at 55.88 101.6 0)
@@ -6887,7 +6931,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (hide yes))
+				)
+			)
 		)
 		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/littelfuse-c-k/KSC621J-LFS/966019"
 			(at 55.88 101.6 0)
@@ -6897,7 +6942,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				) (hide yes))
+				)
+			)
 		)
 		(property "Distributor Link 2" ""
 			(at 55.88 101.6 0)
@@ -7089,42 +7135,6 @@
 				)
 			)
 		)
-	)
-	(no_connect
-		(at 175.26 114.3)
-		(uuid "92d749e0-36c3-4664-8f7f-880d4ee561db")
-	)
-	(no_connect
-		(at 175.26 134.62)
-		(uuid "52f64a8d-c95f-4fdb-add7-11c4b32c3d93")
-	)
-	(no_connect
-		(at 205.74 137.16)
-		(uuid "e974241b-c35d-4572-9ff4-7edb991135fd")
-	)
-	(no_connect
-		(at 205.74 132.08)
-		(uuid "fe6071dd-8a93-4686-926a-0c9944ed0d6b")
-	)
-	(no_connect
-		(at 175.26 132.08)
-		(uuid "c5464d11-dc54-4590-a29b-4ae81cb185bc")
-	)
-	(no_connect
-		(at 175.26 129.54)
-		(uuid "e57d6f8c-2d98-45e3-a4be-acfc784a84d5")
-	)
-	(no_connect
-		(at 205.74 139.7)
-		(uuid "0fd885e7-7851-4252-8442-8ce72c1a78dd")
-	)
-	(no_connect
-		(at 205.74 134.62)
-		(uuid "07a609b8-4bd3-4298-997c-80aa8bdbe4ac")
-	)
-	(no_connect
-		(at 205.74 147.32)
-		(uuid "83a73234-5f68-4c30-9813-364833f16281")
 	)
 	(sheet_instances
 		(path "/"
