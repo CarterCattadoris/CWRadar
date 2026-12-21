@@ -1,12 +1,12 @@
 Quantity,Manufacturer Part Number,Manufacturer,Customer Reference,Description,DigiKey URL
 1,PCM1808PWR,Texas Instruments,ADC1001,PCM1808,https://www.digikey.com/en/products/detail/texas-instruments/PCM1808PWR/1573355
 2,TPS62933FDRLR,Texas Instruments,"BUCK301,BUCK302",TPS62933F,https://www.digikey.com/en/products/detail/texas-instruments/TPS62933FDRLR/16669312
-7,C0603C105K3RACTU,KEMET,"C201,C206,C334,C807,C816,C907,C916",1u,https://www.digikey.com/en/products/detail/kemet/C0603C105K3RACTU/3317582
+8,C0603C105K3RACTU,KEMET,"C201,C206,C334,C501,C807,C816,C907,C916",1u,https://www.digikey.com/en/products/detail/kemet/C0603C105K3RACTU/3317582
 2,TMK212BBJ106KD-T,Taiyo Yuden,"C301,C307",10u,https://www.digikey.com/en/products/detail/taiyo-yuden/TMK212BBJ106KD-T/7403952
-7,12063D226KAT2A,KYOCERA AVX,"C204,C205,C305,C306,C311,C312,C401",22u,https://www.digikey.com/en/products/detail/kyocera-avx/12063D226KAT2A/6148999
+5,12063D226KAT2A,KYOCERA AVX,"C305,C306,C311,C312,C401",22u,https://www.digikey.com/en/products/detail/kyocera-avx/12063D226KAT2A/6148999
 25,CL05B104KB54PNC,Samsung Electro Mechanics,"C211,C302,C304,C308,C310,C314,C319,C324,C329,C335,C402,C502,C503,C504,C605,C705,C707,C709,C806,C815,C906,C915,C1002,C1004,C1006",100n,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL05B104KB54PNC/11487801?s=N4IgTCBcDaIMIBkAMBWAQgRiQFgNJpWwAUA5OEAXQF8g
 2,CL05B223KB5NNNC,Samsung,"C303,C309",22n,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL05B223KB5NNNC/10478981
-11,CL21B106KOQNNNE,Samsung,"C313,C318,C323,C328,C333,C501,C604,C701,C1001,C1003,C1005",10u,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21B106KOQNNNE/3888530
+9,CL21B106KOQNNNE,Samsung,"C313,C318,C323,C328,C333,C604,C1001,C1003,C1005",10u,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21B106KOQNNNE/3888530
 8,CL05B103KB5NNNC,Samsung,"C315,C316,C320,C321,C325,C326,C330,C331",10n,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL05B103KB5NNNC/3886686
 4,GRM31CR61A476ME15L,Murata,"C317,C322,C327,C332",47u,https://www.digikey.com/en/products/detail/murata-electronics/GRM31CR61A476ME15L/2334879
 10,CL05A105KP5NNNC,Samsung,"C403,C607,C608,C609,C611,C612,C613,C614,C615,C616",1u,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734
@@ -28,7 +28,7 @@ Quantity,Manufacturer Part Number,Manufacturer,Customer Reference,Description,Di
 1,ADL5380ACPZ-R7,Analog Devices,DEMOD701,ADL5380,https://www.digikey.com/en/products/detail/analog-devices-inc/ADL5380ACPZ-R7/2107486?s=N4IgTCBcDaIIYBMA2BWAzADgAwgLoF8g
 2,USBLC6-2SC6,STMicroelectronics,"ESD202,ESD501",USBLC6-2SC6,https://www.digikey.com/en/products/detail/stmicroelectronics/USBLC6-2SC6/1040559
 2,INA819IDR,Texas Instruments,"INA801,INA901",INA819,https://www.digikey.com/en/products/detail/texas-instruments/INA819IDR/10448284
-1,B2B-PH-K-S,JST,J301,PH_2P,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2B-PH-K-S/926611
+2,B2B-PH-K-S,JST,"J301,J502",PH_2P,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2B-PH-K-S/926611
 2,0732511153,Molex,"J601,J701",TX SMA,https://www.digikey.com/en/products/detail/molex/0732511153/11305709
 1,SRP7028A-100M,Bourns,L301,10uH,https://www.digikey.com/en/products/detail/bourns-inc/SRP7028A-100M/4876641
 1,74438357068,Würth Elektronik,L302,6.8uH,https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/74438357068/6833542
@@ -78,3 +78,4 @@ Quantity,Manufacturer Part Number,Manufacturer,Customer Reference,Description,Di
 1,B3B-PH-K-S,JST,J501,PH_3P,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B3B-PH-K-S/926612
 4,KSC621J LFS,C&K,"SW401,SW402,SW501,SW502",KSC621J,https://www.digikey.com/en/products/detail/littelfuse-c-k/KSC621J-LFS/966019
 1,LM73100RPWR,Texas Instruments,OR201,LM73100,https://www.digikey.com/en/products/detail/texas-instruments/LM73100RPWR/13627234
+1,EEH-ZA1V470P,Panasonic Industry,C204,47u,https://www.digikey.com/en/products/detail/panasonic-industry/EEH-ZA1V470P/3088120

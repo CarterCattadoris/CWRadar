@@ -712,5 +712,12 @@
   "datasheet": "https://www.ti.com/lit/ds/symlink/lm73100.pdf",
   "digikey_pn": "296-LM73100RPWRCT-ND",
   "stock_2026_12_10": 42377
+ },
+ "EEH-ZA1V470P": {
+  "manufacturer_dk": "Panasonic Industry",
+  "digikey": "https://www.digikey.com/en/products/detail/panasonic-industry/EEH-ZA1V470P/3088120",
+  "datasheet": "https://industrial.panasonic.com/cdbs/www-data/pdf/RDD0000/ABA0000C1221.pdf",
+  "digikey_pn": "P15454CT-ND",
+  "stock_2026_12_21": 20560
  }
 }
