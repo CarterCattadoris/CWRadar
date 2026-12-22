@@ -592,11 +592,13 @@
       },
       {
         "clearance": 0.2,
+        "diff_pair_gap": 0.2032,
+        "diff_pair_width": 0.2062,
         "name": "RF",
         "pcb_color": "rgb(255, 0, 255)",
         "priority": 3,
         "schematic_color": "rgb(255, 0, 255)",
-        "track_width": 0.29,
+        "track_width": 0.3058,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3
@@ -610,13 +612,13 @@
       },
       {
         "clearance": 0.2,
-        "diff_pair_gap": 0.12,
-        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.2032,
+        "diff_pair_width": 0.2703,
         "name": "USB_90",
         "pcb_color": "rgb(255, 153, 0)",
         "priority": 5,
         "schematic_color": "rgb(255, 153, 0)",
-        "track_width": 0.2,
+        "track_width": 0.2703,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3

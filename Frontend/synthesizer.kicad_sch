@@ -6513,7 +6513,7 @@
 		(uuid "0852434f-f8ee-5890-a3e1-6b66b1000a13")
 	)
 	(junction
-		(at 238.76 152.4)
+		(at 238.76 170.18)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "08ed5e3b-46df-562f-8c3e-a9fcedcc5e28")
@@ -7940,7 +7940,7 @@
 		)
 		(uuid "4067d469-d091-5dea-9b15-a189ad5d2656")
 	)
-	(label "TX_RF"
+	(label "MON_RF"
 		(at 233.68 170.18 0)
 		(effects
 			(font
@@ -8180,7 +8180,7 @@
 		)
 		(uuid "f2b91ced-d92b-5359-9407-b608aa26a174")
 	)
-	(label "MON_RF"
+	(label "TX_RF"
 		(at 233.68 152.4 0)
 		(effects
 			(font
@@ -8791,7 +8791,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 238.76 160.02 0)
+		(at 238.76 177.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8801,7 +8801,7 @@
 		(dnp no)
 		(uuid "07ed6b5a-34b7-5f5e-aae7-08f50fe2b28f")
 		(property "Reference" "#PWR40"
-			(at 238.76 166.37 0)
+			(at 238.76 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8812,7 +8812,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 238.76 163.83 0)
+			(at 238.76 181.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8822,7 +8822,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 238.76 160.02 0)
+			(at 238.76 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8833,7 +8833,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 238.76 160.02 0)
+			(at 238.76 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8844,7 +8844,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 238.76 160.02 0)
+			(at 238.76 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10084,7 +10084,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_Coaxial")
-		(at 248.92 170.18 0)
+		(at 248.92 152.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10094,7 +10094,7 @@
 		(dnp no)
 		(uuid "255f94a2-9df6-5ae7-82c5-da030c7429d6")
 		(property "Reference" "J601"
-			(at 252.73 167.64 0)
+			(at 252.73 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10105,7 +10105,7 @@
 			)
 		)
 		(property "Value" "TX SMA"
-			(at 252.73 170.18 0)
+			(at 252.73 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10116,7 +10116,7 @@
 			)
 		)
 		(property "Footprint" "Connector_Coaxial:SMA_Molex_73251-1153_EdgeMount_Horizontal"
-			(at 248.92 170.18 0)
+			(at 248.92 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10127,7 +10127,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/732511153?display=pdf"
-			(at 248.92 170.18 0)
+			(at 248.92 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10138,7 +10138,7 @@
 			)
 		)
 		(property "Description" "SMA jack, edge mount, 1.6 mm PCB"
-			(at 248.92 170.18 0)
+			(at 248.92 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10149,7 +10149,7 @@
 			)
 		)
 		(property "Manufacturer" "Molex"
-			(at 248.92 170.18 0)
+			(at 248.92 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10160,7 +10160,7 @@
 			)
 		)
 		(property "Mfg Part #" "0732511153"
-			(at 248.92 170.18 0)
+			(at 248.92 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10171,7 +10171,7 @@
 			)
 		)
 		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/molex/0732511153/11305709"
-			(at 248.92 170.18 0)
+			(at 248.92 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11064,7 +11064,7 @@
 	)
 	(symbol
 		(lib_id "cwradar:49R9")
-		(at 238.76 156.21 0)
+		(at 238.76 173.99 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11074,7 +11074,7 @@
 		(dnp no)
 		(uuid "389f3c8a-bb98-5d96-98fe-1561d063a751")
 		(property "Reference" "R612"
-			(at 241.3 154.94 0)
+			(at 241.3 172.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11085,7 +11085,7 @@
 			)
 		)
 		(property "Value" "49R9"
-			(at 241.3 157.48 0)
+			(at 241.3 175.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11096,7 +11096,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 238.76 156.21 0)
+			(at 238.76 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11107,7 +11107,7 @@
 			)
 		)
 		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-			(at 238.76 156.21 0)
+			(at 238.76 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11118,7 +11118,7 @@
 			)
 		)
 		(property "Description" "49.9 Ohm ±1% 0402 thick film"
-			(at 238.76 156.21 0)
+			(at 238.76 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11129,7 +11129,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 238.76 156.21 0)
+			(at 238.76 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11140,7 +11140,7 @@
 			)
 		)
 		(property "Mfg Part #" "RC0402FR-0749R9L"
-			(at 238.76 156.21 0)
+			(at 238.76 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11151,7 +11151,7 @@
 			)
 		)
 		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/RC0402FR-0749R9L/726621"
-			(at 238.76 156.21 0)
+			(at 238.76 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11162,7 +11162,7 @@
 			)
 		)
 		(property "Distributor Link 2" ""
-			(at 238.76 156.21 0)
+			(at 238.76 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11173,7 +11173,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 238.76 156.21 0)
+			(at 238.76 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17539,7 +17539,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_Coaxial")
-		(at 248.92 152.4 0)
+		(at 248.92 170.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17549,7 +17549,7 @@
 		(dnp yes)
 		(uuid "c2b828a0-9eec-50ee-b3f4-02f5cc0a2e3a")
 		(property "Reference" "J602"
-			(at 252.73 149.86 0)
+			(at 252.73 167.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17560,7 +17560,7 @@
 			)
 		)
 		(property "Value" "MON SMA"
-			(at 252.73 152.4 0)
+			(at 252.73 170.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17571,7 +17571,7 @@
 			)
 		)
 		(property "Footprint" "Connector_Coaxial:SMA_Molex_73251-1153_EdgeMount_Horizontal"
-			(at 248.92 152.4 0)
+			(at 248.92 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17582,7 +17582,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/732511153?display=pdf"
-			(at 248.92 152.4 0)
+			(at 248.92 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17593,7 +17593,7 @@
 			)
 		)
 		(property "Description" "SMA jack, edge mount, 1.6 mm PCB"
-			(at 248.92 152.4 0)
+			(at 248.92 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17604,7 +17604,7 @@
 			)
 		)
 		(property "Manufacturer" "Molex"
-			(at 248.92 152.4 0)
+			(at 248.92 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17615,7 +17615,7 @@
 			)
 		)
 		(property "Mfg Part #" "0732511153"
-			(at 248.92 152.4 0)
+			(at 248.92 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17626,7 +17626,7 @@
 			)
 		)
 		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/molex/0732511153/11305709"
-			(at 248.92 152.4 0)
+			(at 248.92 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
