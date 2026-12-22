@@ -62,6 +62,12 @@
   (constraint clearance (min 0.15mm))
   (condition "A.intersectsCourtyard('DEMOD701') || A.intersectsCourtyard('PLL601')"))
 
+# Fine-pitch power parts: their own pad gaps (0.45-0.5 mm pitch) are below the Power / PWR_BATT class
+# clearance (0.20 / 0.25). Inside these courtyards fall back to 0.15 mm (JLC min 0.09). Carter OK'd 2026-12-21.
+(rule "Fine-pitch power parts"
+  (constraint clearance (min 0.15mm))
+  (condition "A.intersectsCourtyard('OR201') || A.intersectsCourtyard('USB201') || A.intersectsCourtyard('BUCK301') || A.intersectsCourtyard('BUCK302')"))
+
 # EP thermal vias (0.6/0.3) in the MAX2871 and ADL5380 footprints are vias, not component PTH pads.
 (rule "EP thermal vias"
   (constraint annular_width (min 0.15mm))
