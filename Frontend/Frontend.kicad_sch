@@ -31,6 +31,16 @@
 	)
 	(wire
 		(pts
+			(xy 137.16 99.06) (xy 167.64 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "037b2649-3392-4a02-870c-c2ee4dfd9848")
+	)
+	(wire
+		(pts
 			(xy 279.4 40.64) (xy 309.88 40.64)
 		)
 		(stroke
@@ -48,6 +58,16 @@
 			(type default)
 		)
 		(uuid "14845cec-4fcb-57ce-b365-a0dc94e126d0")
+	)
+	(wire
+		(pts
+			(xy 137.16 101.6) (xy 167.64 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16dbf10d-9add-4f42-8cea-e51cf327dddc")
 	)
 	(wire
 		(pts
@@ -181,13 +201,13 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 106.68) (xy 96.52 106.68)
+			(xy 137.16 104.14) (xy 167.64 104.14)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "79350ab7-061b-52ce-bc72-8471d891721e")
+		(uuid "7ac0423e-0dbf-469e-85b0-b83822b170ba")
 	)
 	(wire
 		(pts
@@ -291,6 +311,16 @@
 	)
 	(wire
 		(pts
+			(xy 137.16 93.98) (xy 167.64 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c20037d3-afd0-4758-b72e-645460a37a1e")
+	)
+	(wire
+		(pts
 			(xy 345.44 38.1) (xy 370.84 38.1)
 		)
 		(stroke
@@ -318,6 +348,16 @@
 			(type default)
 		)
 		(uuid "edc4cf9b-c72e-5af4-ad52-5c7f59e66ae7")
+	)
+	(wire
+		(pts
+			(xy 137.16 96.52) (xy 167.64 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f309090e-beba-4155-a760-7483f39cb90b")
 	)
 	(wire
 		(pts
@@ -456,6 +496,56 @@
 		(pin "BTN2" output
 			(at 167.64 111.76 180)
 			(uuid "bde65631-df05-5150-b103-db86bbfc70a5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DISP_SCLK" input
+			(at 167.64 93.98 180)
+			(uuid "ccd258dc-34c1-4b95-9fd2-15d8d671f5d9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DISP_SI" input
+			(at 167.64 96.52 180)
+			(uuid "943a54d6-fa1c-4b4a-8382-cf242905c75f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DISP_CS" input
+			(at 167.64 99.06 180)
+			(uuid "a3285d1e-5a83-4117-ba8d-14048c9d34f4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DISP_EXTCOMIN" input
+			(at 167.64 101.6 180)
+			(uuid "1b99a153-9e34-47db-ae46-da48f732bfe6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DISP_EN" input
+			(at 167.64 104.14 180)
+			(uuid "e3ea8a0e-56f6-4643-89e8-074667811ea8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -675,16 +765,6 @@
 				(justify left)
 			)
 		)
-		(pin "EN_ANALOG" output
-			(at 96.52 106.68 180)
-			(uuid "73bdf24f-b163-5b39-a8f6-af022bf3eae8")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "SYN_SCK" output
 			(at 137.16 40.64 0)
 			(uuid "dc36f2f3-f153-52aa-9263-47b976e4590d")
@@ -828,6 +908,56 @@
 		(pin "I2S_DOUT" input
 			(at 137.16 132.08 0)
 			(uuid "2b676ad2-5043-52ef-ad46-f2557bbc27ad")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DISP_SCLK" output
+			(at 137.16 93.98 0)
+			(uuid "652bd3fc-da88-4f99-bcc0-97bee50888b2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DISP_SI" output
+			(at 137.16 96.52 0)
+			(uuid "637aa3b4-d562-4f7a-849e-3d821584fd5d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DISP_CS" output
+			(at 137.16 99.06 0)
+			(uuid "38718120-3578-414a-ade9-1b6781158581")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DISP_EXTCOMIN" output
+			(at 137.16 101.6 0)
+			(uuid "b2664d23-9502-4857-87d2-7a0af08b85be")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DISP_EN" output
+			(at 137.16 104.14 0)
+			(uuid "74d11cb1-468a-4011-b3c8-259268f7fdc3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1243,16 +1373,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
-			)
-		)
-		(pin "EN_ANALOG" input
-			(at 66.04 106.68 0)
-			(uuid "e68a057e-ce7b-5b17-a0f7-393b998f5e7e")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 		(instances

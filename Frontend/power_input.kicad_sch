@@ -11198,7 +11198,7 @@
 		)
 		(uuid "169c036f-5666-48ec-9e99-14b0ddb64de7")
 	)
-	(text "F201 2 A fast protects both inputs.\n+VIN bulk: C204 47u 35V hybrid polymer\n(input damping, TPS62933 SLUSEA4D sec. 11)\n+ buck CIN 2 x 10u.\nVIN_SENSE 226k/30k9 = 0.120:\n12 V -> 1.44 V, 9 V -> 1.08 V, 5 V -> 0.60 V\n(ESP32 IO1, ADC1_CH0, ATTEN2 0-1.6 V)."
+	(text "F201 2 A fast protects both inputs.\n+VIN bulk: C204 47u 35V hybrid polymer\n(input damping, TPS62933 SLUSEA4D sec. 11)\n+ buck CIN 2 x 10u.\nVIN_SENSE 226k/30k9 = 0.120:\n12 V -> 1.44 V, 9 V -> 1.08 V, 5 V -> 0.60 V\n(ESP32 IO4, ADC1_CH3, ATTEN2 0-1.6 V)."
 		(exclude_from_sim no)
 		(at 80.01 175.26 0)
 		(effects
@@ -13013,84 +13013,6 @@
 			(project "Frontend"
 				(path "/b0666bf5-aed6-40cf-96a3-97fbd780bef0/e5e52606-975f-563b-9bcb-7c3ef0131eff"
 					(reference "R215")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 264.16 139.7 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2f8bd544-5730-552d-b68d-58ea6bd025cf")
-		(property "Reference" "TP206"
-			(at 266.7 134.62 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "GND"
-			(at 266.7 137.16 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 264.16 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 264.16 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 264.16 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "af9bec5b-a851-502e-8445-b7960b06c6c1")
-		)
-		(instances
-			(project "Frontend"
-				(path "/b0666bf5-aed6-40cf-96a3-97fbd780bef0/e5e52606-975f-563b-9bcb-7c3ef0131eff"
-					(reference "TP206")
 					(unit 1)
 				)
 			)
@@ -15074,83 +14996,6 @@
 			(project "Frontend"
 				(path "/b0666bf5-aed6-40cf-96a3-97fbd780bef0/e5e52606-975f-563b-9bcb-7c3ef0131eff"
 					(reference "D204")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 264.16 139.7 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "80afd136-e080-5b13-b080-0b56913f52dc")
-		(property "Reference" "#PWR235"
-			(at 264.16 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 264.16 143.51 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 264.16 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 264.16 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 264.16 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "590ffc8a-a9e5-57d5-b591-97af293dd5dd")
-		)
-		(instances
-			(project "Frontend"
-				(path "/b0666bf5-aed6-40cf-96a3-97fbd780bef0/e5e52606-975f-563b-9bcb-7c3ef0131eff"
-					(reference "#PWR235")
 					(unit 1)
 				)
 			)

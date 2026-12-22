@@ -469,201 +469,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "cwradar:100k"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 2.032 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "100k"
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-				(at -1.778 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "100 kOhm ±1% 0402 thick film"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "YAGEO"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Mfg Part #" "RC0402FR-07100KL"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/RC0402FR-07100KL/726526"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Distributor Link 2" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "R res resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "R_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "100k_0_1"
-				(rectangle
-					(start -1.016 2.54)
-					(end 1.016 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "100k_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "cwradar:100n"
 			(pin_numbers
 				(hide yes)
@@ -3158,30 +2963,7 @@
 		)
 		(uuid "5ae39f9a-8b81-50eb-ae20-1af8cc5c8a36")
 	)
-	(rectangle
-		(start 254 81.28)
-		(end 335.28 129.54)
-		(stroke
-			(width 0.254)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "c2c83f13-b070-53e2-b9bc-c3d1b4ec474a")
-	)
-	(text "EN_ANALOG 100k pull-down: LNA and LDO303 start off."
-		(exclude_from_sim no)
-		(at 256.54 111.76 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "04ab5c17-3ee2-5c23-b878-0747eb50379c")
-	)
-	(text "33R source termination at the ESP32. MCLK = GPIO12, BCK = GPIO13, LRCK = GPIO14."
+	(text "33R source termination at the ESP32. MCLK = GPIO48, LRCK = GPIO47, BCK = GPIO21 (DOUT = GPIO14)."
 		(exclude_from_sim no)
 		(at 15.24 220.98 0)
 		(effects
@@ -3192,9 +2974,9 @@
 		)
 		(uuid "1c00b511-bb0c-59f8-88fa-fad0b0337c90")
 	)
-	(text "Straps: GPIO0 BOOT (pull-up + SW402), GPIO3 and GPIO45 unused (no pull-up),\nGPIO46 = STATUS_LED (LED + R to GND only: reads low at boot). GPIO26-32 are not module pins.\nN16R2 (quad PSRAM): GPIO35-37 are free spares (NC). Pad-JTAG GPIO39-42 used: debug via USB-JTAG."
+	(text "Straps: GPIO0 BOOT (pull-up + SW402). GPIO45 (VDD_SPI) NC, keep it NC or pulled low.\nGPIO46 = SYN_LE (ESP-driven only, internal pull-down: low at boot).\nGPIO3 = SYN_CE (R608 100k to GND; JTAG strap only matters with eFuse).\nDisplay: IO35 SCLK, IO36 SI, IO37 CS, IO38 EXTCOMIN, IO40 DISP. IO39 is skipped\n(pad-JTAG pull-up after reset). N16R2 is quad PSRAM, so IO35-37 are usable.\nSpares (NC): GPIO1, 2, 5-8, 39, 41, 42. Debug via USB-JTAG."
 		(exclude_from_sim no)
-		(at 134.62 167.64 0)
+		(at 134.62 163.83 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3270,21 +3052,6 @@
 		)
 		(uuid "c2e63012-6cc5-573c-8634-82ab9408f0db")
 	)
-	(text "PULL-UPS / PULL-DOWNS"
-		(exclude_from_sim no)
-		(at 255.27 128.27 0)
-		(effects
-			(font
-				(face "Anton")
-				(size 5.08 5.08)
-				(thickness 0.254)
-				(bold yes)
-				(color 0 0 0 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "e087296e-1d0b-5614-bba9-9a94dda375f1")
-	)
 	(text "GPIO19 = D-, GPIO20 = D+. 0R near the module (22R later if needed)."
 		(exclude_from_sim no)
 		(at 15.24 156.21 0)
@@ -3327,12 +3094,6 @@
 		(uuid "ebd3dc70-265e-5fa8-b2ae-5c8b6eadc297")
 	)
 	(junction
-		(at 96.52 96.52)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0cc6821a-6974-5842-bd11-c1e569c6499c")
-	)
-	(junction
 		(at 73.66 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3351,12 +3112,6 @@
 		(uuid "993612e2-5dd2-58a8-87df-e99e74516561")
 	)
 	(junction
-		(at 96.52 124.46)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d6d54859-4859-5bd6-a7e6-9330398fafd8")
-	)
-	(junction
 		(at 190.5 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3369,51 +3124,35 @@
 		(uuid "f39ed23c-f94d-5198-8e9a-a988a15df00b")
 	)
 	(no_connect
-		(at 205.74 134.62)
-		(uuid "07a609b8-4bd3-4298-997c-80aa8bdbe4ac")
-	)
-	(no_connect
-		(at 205.74 124.46)
-		(uuid "0dfb5d39-f2f1-5045-b70c-ad47f4a060c6")
-	)
-	(no_connect
 		(at 205.74 139.7)
 		(uuid "0fd885e7-7851-4252-8442-8ce72c1a78dd")
 	)
 	(no_connect
-		(at 175.26 134.62)
+		(at 175.26 129.54)
+		(uuid "394c5d14-4793-4277-ba2d-aabb4ab1e177")
+	)
+	(no_connect
+		(at 175.26 111.76)
 		(uuid "52f64a8d-c95f-4fdb-add7-11c4b32c3d93")
 	)
 	(no_connect
-		(at 175.26 116.84)
+		(at 175.26 124.46)
 		(uuid "7affc563-b592-5a94-a1ec-63d2cf37e99c")
-	)
-	(no_connect
-		(at 205.74 147.32)
-		(uuid "83a73234-5f68-4c30-9813-364833f16281")
 	)
 	(no_connect
 		(at 175.26 114.3)
 		(uuid "92d749e0-36c3-4664-8f7f-880d4ee561db")
 	)
 	(no_connect
-		(at 175.26 132.08)
+		(at 175.26 127)
 		(uuid "c5464d11-dc54-4590-a29b-4ae81cb185bc")
-	)
-	(no_connect
-		(at 205.74 127)
-		(uuid "d6df7322-4aa9-5821-9738-d32dc45a9c29")
-	)
-	(no_connect
-		(at 205.74 121.92)
-		(uuid "d9a020a4-7bc1-5f91-925d-563e3239d341")
 	)
 	(no_connect
 		(at 205.74 142.24)
 		(uuid "db0c07c8-afaf-54ea-9405-575bd8e7d501")
 	)
 	(no_connect
-		(at 175.26 129.54)
+		(at 175.26 121.92)
 		(uuid "e57d6f8c-2d98-45e3-a4be-acfc784a84d5")
 	)
 	(no_connect
@@ -3486,7 +3225,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 96.52) (xy 96.52 96.52)
+			(xy 86.36 96.52) (xy 106.68 96.52)
 		)
 		(stroke
 			(width 0)
@@ -3526,26 +3265,6 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 124.46) (xy 106.68 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9460469b-4f91-5869-90d0-e5e1dd8c545b")
-	)
-	(wire
-		(pts
-			(xy 96.52 96.52) (xy 106.68 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "986c2221-0819-519a-89f9-5eaafe1f4d74")
-	)
-	(wire
-		(pts
 			(xy 73.66 96.52) (xy 86.36 96.52)
 		)
 		(stroke
@@ -3566,7 +3285,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 124.46) (xy 96.52 124.46)
+			(xy 86.36 124.46) (xy 106.68 124.46)
 		)
 		(stroke
 			(width 0)
@@ -3685,12 +3404,12 @@
 		(uuid "52d10daa-b892-56bd-9e2e-2d87d8023f01")
 	)
 	(label "ESP_MCLK"
-		(at 175.26 139.7 180)
+		(at 205.74 149.86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "5b088d95-c261-59cd-b540-8235fe8b4ac9")
 	)
@@ -3705,12 +3424,12 @@
 		(uuid "6ea4f60c-62b0-54df-9a29-aea5f5cebf84")
 	)
 	(label "ESP_LRCK"
-		(at 175.26 144.78 180)
+		(at 205.74 147.32 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "74cb6aa9-abba-57e6-800d-8aabfe2fe07d")
 	)
@@ -3775,12 +3494,12 @@
 		(uuid "a80dcb01-a77c-53d0-aca9-d8e3a94b4058")
 	)
 	(label "ESP_BCK"
-		(at 175.26 142.24 180)
+		(at 205.74 119.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "ad6128b3-2e0a-52c0-a17c-e5456e621951")
 	)
@@ -3824,24 +3543,14 @@
 		)
 		(uuid "f6f7171b-b937-561c-b914-d5cfe026f886")
 	)
-	(label "EN_ANALOG"
-		(at 304.8 91.44 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f9d1d865-0f8e-5573-96fd-c80d1381f8ea")
-	)
 	(hierarchical_label "BTN1"
 		(shape input)
-		(at 175.26 137.16 180)
+		(at 205.74 111.76 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "00b3598a-7018-5abf-86eb-6734df23783e")
 	)
@@ -3858,7 +3567,7 @@
 	)
 	(hierarchical_label "SYN_RFOUT_EN"
 		(shape output)
-		(at 175.26 149.86 180)
+		(at 175.26 139.7 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3869,18 +3578,18 @@
 	)
 	(hierarchical_label "I2S_DOUT"
 		(shape input)
-		(at 205.74 119.38 0)
+		(at 175.26 144.78 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "24bd6615-f9ea-52cc-b1f4-8b09c1e1ad4a")
 	)
 	(hierarchical_label "VIN_SENSE"
 		(shape input)
-		(at 175.26 111.76 180)
+		(at 175.26 119.38 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3902,16 +3611,27 @@
 	)
 	(hierarchical_label "SYN_LD"
 		(shape input)
-		(at 205.74 109.22 0)
+		(at 175.26 142.24 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "30a81601-9299-52a6-add3-cd8b1042df85")
 	)
 	(hierarchical_label "STATUS_LED"
+		(shape output)
+		(at 175.26 149.86 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4554bdf3-82b8-5ee1-b069-a39fe5d8a2a0")
+	)
+	(hierarchical_label "SYN_LE"
 		(shape output)
 		(at 205.74 144.78 0)
 		(effects
@@ -3919,17 +3639,6 @@
 				(size 1.27 1.27)
 			)
 			(justify left)
-		)
-		(uuid "4554bdf3-82b8-5ee1-b069-a39fe5d8a2a0")
-	)
-	(hierarchical_label "SYN_LE"
-		(shape output)
-		(at 175.26 127 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
 		)
 		(uuid "55550a38-ce50-5214-9f41-c909e22028d5")
 	)
@@ -3955,9 +3664,20 @@
 		)
 		(uuid "65688ba6-7257-50c1-93a4-424c1a0700e8")
 	)
+	(hierarchical_label "DISP_SI"
+		(shape output)
+		(at 205.74 124.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6a5a2c05-3355-4f9a-aad0-992de7c712b2")
+	)
 	(hierarchical_label "BTN2"
 		(shape input)
-		(at 205.74 111.76 0)
+		(at 205.74 109.22 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3968,7 +3688,7 @@
 	)
 	(hierarchical_label "SYN_CE"
 		(shape output)
-		(at 175.26 147.32 180)
+		(at 175.26 116.84 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3977,9 +3697,31 @@
 		)
 		(uuid "8d978a74-6bad-53d5-aae0-5e1c73feda12")
 	)
+	(hierarchical_label "DISP_EN"
+		(shape output)
+		(at 205.74 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9c430bfd-a1cd-49b5-8296-da7125b3ed90")
+	)
+	(hierarchical_label "DISP_SCLK"
+		(shape output)
+		(at 205.74 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a4f49147-59d5-49b8-b01e-3e833d48d745")
+	)
 	(hierarchical_label "SYN_MOSI"
 		(shape output)
-		(at 175.26 121.92 180)
+		(at 175.26 132.08 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3990,7 +3732,7 @@
 	)
 	(hierarchical_label "SYN_MISO"
 		(shape input)
-		(at 175.26 124.46 180)
+		(at 175.26 137.16 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3999,9 +3741,31 @@
 		)
 		(uuid "d47db197-cc4e-5686-9b60-e3a12557f797")
 	)
+	(hierarchical_label "DISP_CS"
+		(shape output)
+		(at 205.74 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "de869e44-ab59-4bae-860d-547b694b9436")
+	)
+	(hierarchical_label "DISP_EXTCOMIN"
+		(shape output)
+		(at 205.74 129.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f2b469fa-d932-46a4-afbc-1db003a39a77")
+	)
 	(hierarchical_label "SYN_SCK"
 		(shape output)
-		(at 175.26 119.38 180)
+		(at 175.26 134.62 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4023,25 +3787,14 @@
 	)
 	(hierarchical_label "LIGHT_GATE"
 		(shape input)
-		(at 205.74 129.54 0)
+		(at 175.26 147.32 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "f9a0fea3-7c4f-50ad-9702-7c4fa5e39087")
-	)
-	(hierarchical_label "EN_ANALOG"
-		(shape output)
-		(at 205.74 149.86 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "fe4f7b2f-f278-5b69-b3b1-8089e70b0041")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -5358,84 +5111,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 96.52 124.46 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "73ce883e-c553-53b2-a0d9-21a7c77bfbbd")
-		(property "Reference" "TP402"
-			(at 99.06 119.38 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "BOOT"
-			(at 99.06 121.92 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 96.52 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 96.52 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 96.52 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6fc3c44a-3101-51a4-9cab-e59d88376646")
-		)
-		(instances
-			(project "Frontend"
-				(path "/b0666bf5-aed6-40cf-96a3-97fbd780bef0/79fdb4ca-9c78-56b3-8de3-13218f55b758"
-					(reference "TP402")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "cwradar:+3V3_D")
 		(at 190.5 88.9 0)
 		(unit 1)
@@ -5804,84 +5479,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 96.52 96.52 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "97c1f7c5-0a10-593c-b8a2-f464039d7b9c")
-		(property "Reference" "TP401"
-			(at 99.06 91.44 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "EN"
-			(at 99.06 93.98 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 96.52 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 96.52 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 96.52 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e0f01386-09e3-5dc9-a90d-78f939984f26")
-		)
-		(instances
-			(project "Frontend"
-				(path "/b0666bf5-aed6-40cf-96a3-97fbd780bef0/79fdb4ca-9c78-56b3-8de3-13218f55b758"
-					(reference "TP401")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "cwradar:33")
 		(at 50.8 210.82 90)
 		(unit 1)
@@ -6010,219 +5607,6 @@
 			(project "Frontend"
 				(path "/b0666bf5-aed6-40cf-96a3-97fbd780bef0/79fdb4ca-9c78-56b3-8de3-13218f55b758"
 					(reference "R407")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "cwradar:100k")
-		(at 304.8 95.25 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a846e230-c73c-5bd0-8463-4700fea931de")
-		(property "Reference" "R410"
-			(at 307.34 93.98 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100k"
-			(at 307.34 96.52 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 304.8 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-			(at 304.8 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "100 kOhm ±1% 0402 thick film"
-			(at 304.8 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 304.8 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mfg Part #" "RC0402FR-07100KL"
-			(at 304.8 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/RC0402FR-07100KL/726526"
-			(at 304.8 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor Link 2" ""
-			(at 304.8 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" ""
-			(at 304.8 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6f3f6bb5-629a-5b8f-b00d-af12bae47164")
-		)
-		(pin "2"
-			(uuid "53f03ebd-b02e-5732-a54f-b87942ed9192")
-		)
-		(instances
-			(project "Frontend"
-				(path "/b0666bf5-aed6-40cf-96a3-97fbd780bef0/79fdb4ca-9c78-56b3-8de3-13218f55b758"
-					(reference "R410")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 304.8 99.06 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "aa976353-d7a6-55b3-9a26-e2a279c022f3")
-		(property "Reference" "#PWR412"
-			(at 304.8 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 304.8 102.87 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 304.8 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 304.8 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 304.8 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cd1d7e7d-f5c9-52d0-8f46-18323b424100")
-		)
-		(instances
-			(project "Frontend"
-				(path "/b0666bf5-aed6-40cf-96a3-97fbd780bef0/79fdb4ca-9c78-56b3-8de3-13218f55b758"
-					(reference "#PWR412")
 					(unit 1)
 				)
 			)

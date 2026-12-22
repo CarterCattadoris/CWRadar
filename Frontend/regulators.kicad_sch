@@ -7994,7 +7994,7 @@
 		)
 		(uuid "82a1c1f2-276e-57fb-9994-1a18131aeaae")
 	)
-	(text "REGULATOR NOTES (TPS62933F SLUSEA4D, TPS7A8300 SBVS197F)\n- FB: VOUT = 0.8 V x (1 + Rtop/Rbot). BUCK301 60.4k/10.0k = 5.63 V; BUCK302 31.6k/10.0k = 3.33 V (TI start 10.2k).\n- fSW: RT from Eq. 2, fSW = 17293 x RT^-0.942. BUCK302 RT 20.5k = 1.0 MHz.\n  BUCK301: Eq. 10 VIN_MIN = VOUT / (1 - fSW x tOFF_MIN 140 ns) = 6.51 V at 1 MHz > 6.2 V, so 1 MHz fails.\n  With losses D = (5.63 + 1.0 x (32m + 85m)) / (6.2 - 76m + 32m) = 0.934 -> fSW <= 474 kHz. RT 51.1k = 425 kHz (Dmax 0.940).\n- L, +VIN 9-12.6 V (barrel): dI = (VIN - VOUT) x D / (L x fSW). BUCK301 10 uH, 425 kHz: 0.50 A p-p at 9 V,\n  0.70 A at 12 V, Isat 3.5 A. BUCK302 6.8 uH, 1 MHz: 0.16 A at 5 V, 0.35 A at 12 V, Isat 3 A.\n  BUCK302 also runs from 5 V USB via OR201 LM73100 (+VIN ~4.7-5.2 V): 7 us max on-time, 98% duty (SLUSEA4D 9.1).\n- LDO EN: LDO303 (+5V_RF) and LDO306 (+V_LNA) on EN_ANALOG (MCU, 100k pull-down); LDO304, LDO305 always on.\n- SS: tSS = CSS x 0.8 V / 5.5 uA: 22n -> 3.2 ms. BST 100n 50V. CIN 10u 25V + 100n. COUT 2 x 22u 25V 1206.\n- LDOs (U303-U306): VIN +VPRE 5.63 V, BIAS open, NR/SS 10n, CIN 10u + 100n, COUT 47u 10V (>= 10 uF effective).\n  Adjustable (5.0 V, range 0.8-5.0 V): R1 105k / R2 20.0k 0.1% (DS Table 3), Vout = 0.8 x (1 + 105/20) = 5.00 V,\n  divider current 40 uA (> 5 uA). CFF 10n FB-OUT. ANY-OUT pins open, SNS open.\n  LDO305: ANY-OUT 1.6 V + 800 mV + 100 mV to GND (0.8 + 2.5 = 3.3 V, max 3.95 V), SNS to OUT, CFF 10n (DS low-noise).\n  PG open-drain to test pads only (add a probe pull-up); DS: CFF may disrupt PG.\n- LDO305 dissipation (5.63 - 3.3) V x 0.2 A = 0.47 W: thermal vias to L2."
+	(text "REGULATOR NOTES (TPS62933F SLUSEA4D, TPS7A8300 SBVS197F)\n- FB: VOUT = 0.8 V x (1 + Rtop/Rbot). BUCK301 60.4k/10.0k = 5.63 V; BUCK302 31.6k/10.0k = 3.33 V (TI start 10.2k).\n- fSW: RT from Eq. 2, fSW = 17293 x RT^-0.942. BUCK302 RT 20.5k = 1.0 MHz.\n  BUCK301: Eq. 10 VIN_MIN = VOUT / (1 - fSW x tOFF_MIN 140 ns) = 6.51 V at 1 MHz > 6.2 V, so 1 MHz fails.\n  With losses D = (5.63 + 1.0 x (32m + 85m)) / (6.2 - 76m + 32m) = 0.934 -> fSW <= 474 kHz. RT 51.1k = 425 kHz (Dmax 0.940).\n- L, +VIN 9-12.6 V (barrel): dI = (VIN - VOUT) x D / (L x fSW). BUCK301 10 uH, 425 kHz: 0.50 A p-p at 9 V,\n  0.70 A at 12 V, Isat 3.5 A. BUCK302 6.8 uH, 1 MHz: 0.16 A at 5 V, 0.35 A at 12 V, Isat 3 A.\n  BUCK302 also runs from 5 V USB via OR201 LM73100 (+VIN ~4.7-5.2 V): 7 us max on-time, 98% duty (SLUSEA4D 9.1).\n- LDO EN: all four TPS7A8300 EN pins tied to IN (+VPRE), always on. EN_ANALOG removed 2026-12-21.\n- SS: tSS = CSS x 0.8 V / 5.5 uA: 22n -> 3.2 ms. BST 100n 50V. CIN 10u 25V + 100n. COUT 2 x 22u 25V 1206.\n- LDOs (U303-U306): VIN +VPRE 5.63 V, BIAS open, NR/SS 10n, CIN 10u + 100n, COUT 47u 10V (>= 10 uF effective).\n  Adjustable (5.0 V, range 0.8-5.0 V): R1 105k / R2 20.0k 0.1% (DS Table 3), Vout = 0.8 x (1 + 105/20) = 5.00 V,\n  divider current 40 uA (> 5 uA). CFF 10n FB-OUT. ANY-OUT pins open, SNS open.\n  LDO305: ANY-OUT 1.6 V + 800 mV + 100 mV to GND (0.8 + 2.5 = 3.3 V, max 3.95 V), SNS to OUT, CFF 10n (DS low-noise).\n  PG open-drain to test pads only (add a probe pull-up); DS: CFF may disrupt PG.\n- LDO305 dissipation (5.63 - 3.3) V x 0.2 A = 0.47 W: thermal vias to L2."
 		(exclude_from_sim no)
 		(at 124.46 177.8 0)
 		(effects
@@ -8196,6 +8196,12 @@
 		(uuid "4b6d3365-1900-5a46-96e6-6b5e1dc6ba0c")
 	)
 	(junction
+		(at 147.32 43.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "580da3d9-3f45-4ed0-8042-ea53e396bc9e")
+	)
+	(junction
 		(at 337.82 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8254,6 +8260,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7e55ebb3-1bb7-59ca-8e3f-5c52490d8dbd")
+	)
+	(junction
+		(at 147.32 119.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "83f689fe-dccb-4107-b39b-1eb93d37bca2")
 	)
 	(junction
 		(at 76.2 137.16)
@@ -8821,6 +8833,16 @@
 	)
 	(wire
 		(pts
+			(xy 147.32 48.26) (xy 147.32 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "509de12d-baaf-495e-aaaf-323ff723a676")
+	)
+	(wire
+		(pts
 			(xy 91.44 129.54) (xy 99.06 129.54)
 		)
 		(stroke
@@ -8858,6 +8880,16 @@
 			(type default)
 		)
 		(uuid "5a2f42e3-2e45-54f3-a9b0-79e9df1be00c")
+	)
+	(wire
+		(pts
+			(xy 149.86 48.26) (xy 147.32 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5aae0847-8a24-4fcd-b88d-c8dffd78a5d6")
 	)
 	(wire
 		(pts
@@ -9018,6 +9050,16 @@
 			(type default)
 		)
 		(uuid "76c327c9-1a75-5d6d-94f7-2edeee97d9c2")
+	)
+	(wire
+		(pts
+			(xy 147.32 124.46) (xy 147.32 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76ec80ad-9ef9-4f3a-a679-c276009bfd4f")
 	)
 	(wire
 		(pts
@@ -9461,6 +9503,16 @@
 	)
 	(wire
 		(pts
+			(xy 149.86 124.46) (xy 147.32 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7b55175-676c-48ed-bb81-2a4a908bfe5e")
+	)
+	(wire
+		(pts
 			(xy 187.96 119.38) (xy 193.04 119.38)
 		)
 		(stroke
@@ -9898,28 +9950,6 @@
 			(justify left bottom)
 		)
 		(uuid "f9de4d1d-eadd-5148-9af8-09d0d6080557")
-	)
-	(hierarchical_label "EN_ANALOG"
-		(shape input)
-		(at 149.86 48.26 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "99243b09-9661-4793-a6a7-df1eedb1ad35")
-	)
-	(hierarchical_label "EN_ANALOG"
-		(shape input)
-		(at 149.86 124.46 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b6aec6c3-7a06-554e-bb51-1debe8c1dfeb")
 	)
 	(symbol
 		(lib_id "cwradar:+VIN")
